@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 760" role="img" aria-label="">
+  <defs>
+    <linearGradient id="f" x1="0" y1="0" x2="0.5" y2="1">
+      <stop offset="0" stop-color="#33a3ca"/>
+      <stop offset="1" stop-color="#0b466c"/>
+    </linearGradient>
+  </defs>
+  <rect width="760" height="760" fill="url(#f)"/>
+  <circle cx="380" cy="172" r="54" fill="#ffd98a"/>
+  <g fill="none" stroke="#fff4e2" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M214 520 V420 H546 V520"/>
+    <path d="M202 420 L236 386 H524 L558 420 Z"/>
+    <path d="M352 386 L380 356 L408 386"/>
+    <path d="M244 520 V470 a16 16 0 0 1 32 0 V520"/>
+    <path d="M300 520 V470 a16 16 0 0 1 32 0 V520"/>
+    <path d="M356 520 V470 a16 16 0 0 1 32 0 V520"/>
+    <path d="M412 520 V470 a16 16 0 0 1 32 0 V520"/>
+    <path d="M468 520 V470 a16 16 0 0 1 32 0 V520"/>
+    <path d="M150 520 V356 H200 V520"/>
+    <path d="M142 356 H208 M146 356 L175 262 L204 356 M175 262 V238"/>
+    <path d="M166 440 V410 a9 9 0 0 1 18 0 V440"/>
+    <path d="M560 520 V356 H610 V520"/>
+    <path d="M552 356 H618 M556 356 L585 262 L614 356 M585 262 V238"/>
+    <path d="M576 440 V410 a9 9 0 0 1 18 0 V440"/>
+    <path d="M50 520 H710"/>
+    <path d="M96 566 q11 -9 22 0 t22 0 q11 -9 22 0 t22 0 q11 -9 22 0 t22 0" opacity=".8"/>
+    <path d="M300 584 q11 -9 22 0 t22 0 q11 -9 22 0 t22 0 q11 -9 22 0 t22 0 q11 -9 22 0 t22 0" opacity=".8"/>
+    <path d="M520 566 q11 -9 22 0 t22 0 q11 -9 22 0 t22 0 q11 -9 22 0 t22 0" opacity=".8"/>
+    <path d="M170 622 q11 -9 22 0 t22 0 q11 -9 22 0 t22 0 q11 -9 22 0 t22 0 q11 -9 22 0 t22 0" opacity=".8"/>
+    <path d="M440 628 q11 -9 22 0 t22 0 q11 -9 22 0 t22 0 q11 -9 22 0 t22 0" opacity=".8"/>
+    <path d="M628 508 V430 L676 500 Z M604 508 H696 L682 528 H618 Z" stroke-width="4"/>
+  </g>
+</svg>

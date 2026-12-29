@@ -12,7 +12,7 @@ Enquanto o domínio não aponta para cá, o site fica em
 /
 ├── index.html               página inicial: logo, aviso da edição 2027 e cards das edições
 ├── edicoes-anteriores/      a mesma lista de cards, em página própria
-├── 2026/, 2025/             site de cada edição, congelado (uma pasta por ano)
+├── 2015/ … 2026/            site de cada edição, congelado (uma pasta por ano)
 ├── assets/                  logo, fontes, CSS e imagens dos cards
 ├── 404.html                 página de endereço não encontrado
 └── .github/workflows/       publicação no Pages
@@ -23,6 +23,9 @@ Cada push na `main` publica o site.
 
 ## Edições anteriores
 
+Estão aqui as edições de 2015 a 2026. A de 2016 está vazia no servidor de origem
+(`2016/index.html` tem zero bytes), por isso o card dela não tem link.
+
 Cada edição mora em `/<ano>/`, o mesmo endereço que sempre teve em
 `agilebrazil.com/<ano>/`. O conteúdo da pasta é o HTML já gerado, copiado do
 servidor: os caminhos `/<ano>/...` estão embutidos nas páginas. Ele só é alterado para
@@ -32,10 +35,10 @@ que mudou.
 Para acrescentar uma edição:
 
 1. Copie o site gerado para a pasta `/<ano>/`.
-2. Troque o `href` do card daquele ano para `/<ano>/` em `index.html` **e** em
-   `edicoes-anteriores/index.html` (a lista se repete nos dois arquivos).
-   Se a edição ainda não tem card, acrescente um no começo da lista, com uma imagem
-   em `assets/img/edicoes/`. Os dois primeiros cards da lista são os largos.
+2. Acrescente o card no começo da lista em `index.html` **e** em
+   `edicoes-anteriores/index.html` (a lista se repete nos dois arquivos), com uma
+   imagem em `assets/img/edicoes/`. Os dois primeiros cards são os largos e os quatro
+   últimos, os menores; a regra está em `assets/css/site.css` (`.grade li:nth-child`).
 3. Abra um pull request e confira as páginas no endereço publicado.
 
 ## Ver o site no seu computador

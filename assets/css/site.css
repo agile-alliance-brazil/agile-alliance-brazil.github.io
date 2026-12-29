@@ -175,23 +175,28 @@ h2 {
   gap: clamp(0.625rem, 1.4vw, 1.125rem);
 }
 
-/* As duas edições mais recentes ocupam a largura toda no celular
-   e metade cada uma em telas largas; as demais, um terço. */
+/* No celular, as duas edições mais recentes ocupam a largura toda e as demais ficam em pares.
+   Em telas largas a grade tem 12 colunas: as duas mais recentes ocupam metade cada uma,
+   as seis seguintes um terço e as mais antigas (da nona em diante) um quarto. */
 .grade li:nth-child(-n + 2) {
   grid-column: span 2;
 }
 
 @media (min-width: 52rem) {
   .grade {
-    grid-template-columns: repeat(6, minmax(0, 1fr));
+    grid-template-columns: repeat(12, minmax(0, 1fr));
     grid-auto-rows: clamp(15rem, 24vw, 20rem);
   }
 
   .grade li {
-    grid-column: span 2;
+    grid-column: span 4;
   }
 
   .grade li:nth-child(-n + 2) {
+    grid-column: span 6;
+  }
+
+  .grade li:nth-child(n + 9) {
     grid-column: span 3;
   }
 }
@@ -265,9 +270,20 @@ h2 {
   );
 }
 
-.edicao:hover img,
-.edicao:focus-visible img {
+a.edicao:hover img,
+a.edicao:focus-visible img {
   transform: scale(1.06);
+}
+
+/* Edição sem site para abrir: mesmo card, sem link e com a imagem mais apagada */
+.edicao-sem-site img {
+  filter: saturate(0.45);
+}
+
+.nota {
+  font-size: 0.8125rem;
+  font-weight: 500;
+  opacity: 0.85;
 }
 
 .edicao-texto {
@@ -352,8 +368,8 @@ h2 {
     transition: none;
   }
 
-  .edicao:hover img,
-  .edicao:focus-visible img {
+  a.edicao:hover img,
+  a.edicao:focus-visible img {
     transform: none;
   }
 }

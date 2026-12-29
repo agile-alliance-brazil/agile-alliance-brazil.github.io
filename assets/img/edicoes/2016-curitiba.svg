@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 760" role="img" aria-label="">
+  <defs>
+    <linearGradient id="f" x1="0" y1="0" x2="0.5" y2="1">
+      <stop offset="0" stop-color="#66b546"/>
+      <stop offset="1" stop-color="#1d6732"/>
+    </linearGradient>
+  </defs>
+  <rect width="760" height="760" fill="url(#f)"/>
+  <circle cx="140" cy="170" r="54" fill="#ffd98a"/>
+  <g fill="none" stroke="#fff4e2" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M300 470 V372 C300 286 330 236 380 236 C430 236 460 286 460 372 V470"/>
+    <path d="M340 470 V300 M380 470 V236 M420 470 V300 M300 372 H460"/>
+    <path d="M366 236 V206 H394 V236 M380 206 V180"/>
+    <path d="M186 470 V414 C186 356 217 330 243 330 C269 330 300 356 300 414 V470"/>
+    <path d="M243 470 V330 M186 414 H300"/>
+    <path d="M460 470 V414 C460 356 491 330 517 330 C543 330 574 356 574 414 V470"/>
+    <path d="M517 470 V330 M460 414 H574"/>
+    <path d="M160 470 H600"/>
+    <path d="M380 470 V520 M250 520 C250 494 300 484 330 500 M510 520 C510 494 460 484 430 500" opacity=".85"/>
+    <path d="M60 520 H700"/>
+    <path d="M648 520 V286"/>
+    <path d="M596 278 Q596 300 648 300 Q700 300 700 278"/>
+    <path d="M608 316 Q608 338 648 338 Q688 338 688 316"/>
+    <path d="M620 350 Q620 372 648 372 Q676 372 676 350"/>
+  </g>
+</svg>
