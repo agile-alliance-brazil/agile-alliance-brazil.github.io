@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 760" role="img" aria-label="">
+  <defs>
+    <linearGradient id="f" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0" stop-color="#ff8a5c"/>
+      <stop offset="1" stop-color="#d93658"/>
+    </linearGradient>
+  </defs>
+  <rect width="760" height="760" fill="url(#f)"/>
+  <circle cx="590" cy="188" r="64" fill="#ffd98a"/>
+  <g fill="none" stroke="#fff4e2" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M150 520 C150 430 168 320 196 236"/>
+    <path d="M196 236 C156 196 110 194 72 228"/>
+    <path d="M196 236 C166 174 124 150 86 152"/>
+    <path d="M196 236 C190 172 170 132 142 106"/>
+    <path d="M196 236 C210 172 240 136 276 122"/>
+    <path d="M196 236 C230 188 276 178 310 194"/>
+    <path d="M196 236 C236 218 276 228 300 260"/>
+    <circle cx="184" cy="248" r="8"/><circle cx="206" cy="252" r="8"/>
+    <ellipse cx="452" cy="446" rx="74" ry="44"/>
+    <path d="M432 404 V378 M472 404 V378"/>
+    <circle cx="432" cy="370" r="7"/><circle cx="472" cy="370" r="7"/>
+    <path d="M384 430 C352 416 338 392 344 366"/>
+    <path d="M344 366 C318 356 310 322 330 304 C336 322 346 332 360 334 C356 318 360 306 370 300 C386 322 376 356 344 366 Z"/>
+    <path d="M520 430 C552 416 566 392 560 366"/>
+    <path d="M560 366 C586 356 594 322 574 304 C568 322 558 332 544 334 C548 318 544 306 534 300 C518 322 528 356 560 366 Z"/>
+    <path d="M388 462 L346 476 L326 508"/>
+    <path d="M396 476 L362 496 L350 524"/>
+    <path d="M412 486 L388 508 L384 530"/>
+    <path d="M516 462 L558 476 L578 508"/>
+    <path d="M508 476 L542 496 L554 524"/>
+    <path d="M492 486 L516 508 L520 530"/>
+    <path d="M40 536 H720"/>
+    <path d="M250 580 q11 -9 22 0 t22 0 q11 -9 22 0 t22 0 q11 -9 22 0 t22 0 q11 -9 22 0 t22 0" opacity=".8"/>
+    <path d="M470 580 q11 -9 22 0 t22 0 q11 -9 22 0 t22 0 q11 -9 22 0 t22 0" opacity=".8"/>
+    <path d="M120 620 q11 -9 22 0 t22 0 q11 -9 22 0 t22 0 q11 -9 22 0 t22 0" opacity=".8"/>
+    <path d="M360 620 q11 -9 22 0 t22 0 q11 -9 22 0 t22 0 q11 -9 22 0 t22 0 q11 -9 22 0 t22 0" opacity=".8"/>
+  </g>
+</svg>

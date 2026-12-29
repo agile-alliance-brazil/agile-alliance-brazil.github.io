@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 760" role="img" aria-label="">
+  <defs>
+    <linearGradient id="f" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffb21f"/>
+      <stop offset="1" stop-color="#e2581b"/>
+    </linearGradient>
+  </defs>
+  <rect width="760" height="760" fill="url(#f)"/>
+  <!-- o caminho da caravana pelas cinco regiões -->
+  <path d="M96 150 C260 90 330 250 470 190 S700 170 640 300 S300 300 250 400 S420 520 600 470"
+        fill="none" stroke="#fff6e6" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 20"/>
+  <g fill="#e9661c" stroke="#fff6e6" stroke-width="6">
+    <circle cx="96" cy="150" r="22"/>
+    <circle cx="470" cy="190" r="22"/>
+    <circle cx="640" cy="300" r="22"/>
+    <circle cx="250" cy="400" r="22"/>
+  </g>
+  <!-- última parada: o losango do logo -->
+  <rect x="574" y="444" width="52" height="52" rx="10" transform="rotate(45 600 470)" fill="#fff6e6"/>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 760" role="img" aria-label="">
+  <defs>
+    <linearGradient id="f" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2fa84a"/>
+      <stop offset="1" stop-color="#0d5a2a"/>
+    </linearGradient>
+    <g id="p" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="0" y="0" width="150" height="112" rx="16"/>
+      <circle cx="75" cy="44" r="17"/>
+      <path d="M43 96 a32 28 0 0 1 64 0"/>
+    </g>
+  </defs>
+  <rect width="760" height="760" fill="url(#f)"/>
+  <!-- mosaico de videochamada -->
+  <g stroke="#e9f8ea" stroke-width="5" opacity=".92">
+    <use href="#p" x="56" y="112"/><use href="#p" x="226" y="112"/><use href="#p" x="396" y="112"/><use href="#p" x="566" y="112"/>
+    <use href="#p" x="56" y="250"/><use href="#p" x="396" y="250"/><use href="#p" x="566" y="250"/>
+    <use href="#p" x="56" y="388"/><use href="#p" x="226" y="388"/><use href="#p" x="396" y="388"/><use href="#p" x="566" y="388"/>
+  </g>
+  <!-- quem está falando -->
+  <g stroke="#ffb629" stroke-width="7"><use href="#p" x="226" y="250"/></g>
+</svg>

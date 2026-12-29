@@ -1,0 +1,55 @@
+name: Publicar no GitHub Pages
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Baixar o repositório
+        uses: actions/checkout@v4
+
+      # O site é HTML puro: não há build. Só separamos o que vai ao ar do que é do
+      # repositório (README, workflows) e do que veio junto do servidor antigo e não
+      # serve aqui (.htaccess e sobras de download na pasta de 2025).
+      - name: Montar a pasta publicada
+        run: |
+          mkdir _publicado
+          rsync -a \
+            --exclude '.git' \
+            --exclude '.github' \
+            --exclude '_publicado' \
+            --exclude 'README.md' \
+            --exclude '.htaccess' \
+            --exclude 'wget-log' \
+            --exclude 'open?id=*' \
+            --exclude 'uc?export=*' \
+            ./ _publicado/
+
+      - name: Configurar o Pages
+        uses: actions/configure-pages@v5
+
+      - name: Enviar a pasta
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _publicado
+
+      - name: Publicar
+        id: deployment
+        uses: actions/deploy-pages@v4

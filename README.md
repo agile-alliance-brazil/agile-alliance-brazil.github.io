@@ -1,0 +1,63 @@
+# Site da Agile Brazil
+
+Este repositório publica o site [agilebrazil.com](https://www.agilebrazil.com) pelo GitHub Pages:
+a página inicial e o site de cada edição anterior, guardado como HTML estático.
+
+Enquanto o domínio não aponta para cá, o site fica em
+<https://agile-alliance-brazil.github.io/>.
+
+## Como está organizado
+
+```
+/
+├── index.html               página inicial: logo, aviso da edição 2027 e cards das edições
+├── edicoes-anteriores/      a mesma lista de cards, em página própria
+├── 2026/, 2025/             site de cada edição, congelado (uma pasta por ano)
+├── assets/                  logo, fontes, CSS e imagens dos cards
+├── 404.html                 página de endereço não encontrado
+└── .github/workflows/       publicação no Pages
+```
+
+Não há build nem gerador: o que está no repositório é o que vai ao ar.
+Cada push na `main` publica o site.
+
+## Edições anteriores
+
+Cada edição mora em `/<ano>/`, o mesmo endereço que sempre teve em
+`agilebrazil.com/<ano>/`. O conteúdo da pasta é o HTML já gerado, copiado do
+servidor, e não deve ser editado: os caminhos `/<ano>/...` estão embutidos nas páginas.
+
+Para acrescentar uma edição:
+
+1. Copie o site gerado para a pasta `/<ano>/`.
+2. Troque o `href` do card daquele ano para `/<ano>/` em `index.html` **e** em
+   `edicoes-anteriores/index.html` (a lista se repete nos dois arquivos).
+   Se a edição ainda não tem card, acrescente um no começo da lista, com uma imagem
+   em `assets/img/edicoes/`. Os dois primeiros cards da lista são os largos.
+3. Abra um pull request e confira as páginas no endereço publicado.
+
+## Ver o site no seu computador
+
+As páginas usam caminhos a partir da raiz (`/assets/...`), então abra por um servidor local:
+
+```
+python3 -m http.server 8000
+```
+
+e acesse <http://localhost:8000/>.
+
+## Imagens dos cards
+
+Ficam em `assets/img/edicoes/`, uma por edição. São ilustrações em traço, em SVG, feitas
+para esta página: um marco da cidade (ou do formato, nas edições online) sobre um
+degradê de cor. A de 2023 é a exceção: é o traço dos prédios de São Paulo do banner
+daquela edição, realçado.
+
+Para manter o conjunto ao acrescentar uma edição: traço claro de 5 px, uma cor de fundo
+que ainda não foi usada e um único elemento preenchido (o sol, a lua). O texto do card
+fica sobre a base da imagem, então o desenho deve ocupar a metade de cima.
+
+## Fontes
+
+Bricolage Grotesque e Instrument Sans (ambas SIL Open Font License) estão em
+`assets/fonts/`, com as licenças ao lado.

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 760" role="img" aria-label="">
+  <defs>
+    <linearGradient id="ceu" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a1c6b"/>
+      <stop offset=".42" stop-color="#b8336b"/>
+      <stop offset=".68" stop-color="#f4783a"/>
+      <stop offset=".69" stop-color="#8a2c5c"/>
+      <stop offset="1" stop-color="#3d1750"/>
+    </linearGradient>
+    <clipPath id="acima"><rect width="760" height="520"/></clipPath>
+  </defs>
+  <rect width="760" height="760" fill="url(#ceu)"/>
+  <!-- sol se pondo no Guaíba -->
+  <circle cx="575" cy="468" r="96" fill="#ffd98a" clip-path="url(#acima)"/>
+  <g stroke="#ffd98a" stroke-width="6" stroke-linecap="round" opacity=".85">
+    <line x1="492" y1="548" x2="658" y2="548"/>
+    <line x1="516" y1="574" x2="634" y2="574"/>
+    <line x1="540" y1="600" x2="610" y2="600"/>
+    <line x1="558" y1="626" x2="592" y2="626"/>
+  </g>
+  <!-- outra margem -->
+  <path d="M0 520 L0 506 C90 498 150 512 230 508 S380 500 470 510 S640 504 760 512 L760 520 Z" fill="#3d1750" opacity=".55"/>
+  <!-- Usina do Gasômetro, em traço -->
+  <g fill="none" stroke="#fff1de" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M118 520 L130 176 L160 176 L172 520"/>
+    <path d="M124 176 L124 160 L166 160 L166 176"/>
+    <path d="M128 250 L162 250 M126 330 L164 330"/>
+    <path d="M212 520 L212 372 L468 372 L468 520"/>
+    <path d="M200 372 L480 372 M212 396 L468 396"/>
+    <path d="M300 372 L300 340 L380 340 L380 372"/>
+    <path d="M236 520 V446 a16 16 0 0 1 32 0 V520"/>
+    <path d="M292 520 V446 a16 16 0 0 1 32 0 V520"/>
+    <path d="M356 520 V446 a16 16 0 0 1 32 0 V520"/>
+    <path d="M412 520 V446 a16 16 0 0 1 32 0 V520"/>
+    <path d="M60 520 H520"/>
+  </g>
+  <!-- veleiro -->
+  <g fill="none" stroke="#fff1de" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" opacity=".9">
+    <path d="M690 500 L690 440 L722 496 Z M664 506 H736"/>
+  </g>
+</svg>
