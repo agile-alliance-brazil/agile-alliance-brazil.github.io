@@ -37,8 +37,8 @@ Para acrescentar uma edição:
 1. Copie o site gerado para a pasta `/<ano>/`.
 2. Acrescente o card no começo da lista em `index.html` **e** em
    `edicoes-anteriores/index.html` (a lista se repete nos dois arquivos), com uma
-   imagem em `assets/img/edicoes/`. Os dois primeiros cards são os largos e os quatro
-   últimos, os menores; a regra está em `assets/css/site.css` (`.grade li:nth-child`).
+   imagem quadrada em `assets/img/edicoes/`. Todos os cards têm o mesmo tamanho:
+   três por linha em telas largas e dois no celular.
 3. Abra um pull request e confira as páginas no endereço publicado.
 
 ## Ao mudar o CSS

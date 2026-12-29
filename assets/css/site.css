@@ -175,29 +175,11 @@ h2 {
   gap: clamp(0.625rem, 1.4vw, 1.125rem);
 }
 
-/* No celular, as duas edições mais recentes ocupam a largura toda e as demais ficam em pares.
-   Em telas largas a grade tem 12 colunas: as duas mais recentes ocupam metade cada uma,
-   as seis seguintes um terço e as mais antigas (da nona em diante) um quarto. */
-.grade li:nth-child(-n + 2) {
-  grid-column: span 2;
-}
-
+/* Todos os cards têm o mesmo tamanho: dois por linha no celular, três em telas largas. */
 @media (min-width: 52rem) {
   .grade {
-    grid-template-columns: repeat(12, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     grid-auto-rows: clamp(15rem, 24vw, 20rem);
-  }
-
-  .grade li {
-    grid-column: span 4;
-  }
-
-  .grade li:nth-child(-n + 2) {
-    grid-column: span 6;
-  }
-
-  .grade li:nth-child(n + 9) {
-    grid-column: span 3;
   }
 }
 
@@ -215,10 +197,6 @@ h2 {
   text-decoration: none;
 }
 
-.grade li:nth-child(-n + 2) .edicao {
-  aspect-ratio: 15 / 8;
-}
-
 @media (min-width: 36rem) {
   .edicao {
     aspect-ratio: 5 / 4;
@@ -226,8 +204,7 @@ h2 {
 }
 
 @media (min-width: 52rem) {
-  .edicao,
-  .grade li:nth-child(-n + 2) .edicao {
+  .edicao {
     aspect-ratio: auto;
     height: 100%;
   }
@@ -258,15 +235,6 @@ h2 {
     rgba(10, 22, 28, 0.62) 0%,
     rgba(10, 22, 28, 0.32) 22%,
     rgba(10, 22, 28, 0) 46%
-  );
-}
-
-.grade li:nth-child(-n + 2) .edicao::after {
-  background: linear-gradient(
-    to top,
-    rgba(10, 22, 28, 0.62) 0%,
-    rgba(10, 22, 28, 0.3) 28%,
-    rgba(10, 22, 28, 0) 54%
   );
 }
 
@@ -304,10 +272,6 @@ a.edicao:focus-visible img {
   line-height: 0.95;
   letter-spacing: -0.025em;
   text-shadow: 0 2px 20px rgba(10, 22, 28, 0.45);
-}
-
-.grade li:nth-child(-n + 2) .ano {
-  font-size: clamp(3rem, 6.4vw, 5rem);
 }
 
 .lugar {
