@@ -41,6 +41,13 @@ Para acrescentar uma edição:
    últimos, os menores; a regra está em `assets/css/site.css` (`.grade li:nth-child`).
 3. Abra um pull request e confira as páginas no endereço publicado.
 
+## Ao mudar o CSS
+
+O Pages deixa o navegador guardar o CSS por alguns minutos. Sempre que alterar
+`assets/css/site.css`, aumente o número em `site.css?v=N` nos três HTMLs
+(`index.html`, `edicoes-anteriores/index.html` e `404.html`), para ninguém ver a página
+nova com o estilo antigo.
+
 ## Ver o site no seu computador
 
 As páginas usam caminhos a partir da raiz (`/assets/...`), então abra por um servidor local:
