@@ -25,7 +25,9 @@ Cada push na `main` publica o site.
 
 Cada edição mora em `/<ano>/`, o mesmo endereço que sempre teve em
 `agilebrazil.com/<ano>/`. O conteúdo da pasta é o HTML já gerado, copiado do
-servidor, e não deve ser editado: os caminhos `/<ano>/...` estão embutidos nas páginas.
+servidor: os caminhos `/<ano>/...` estão embutidos nas páginas. Ele só é alterado para
+corrigir link quebrado ou para funcionar no Pages, sempre em commit próprio que diz o
+que mudou.
 
 Para acrescentar uma edição:
 

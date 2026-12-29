@@ -4426,7 +4426,7 @@ input, select, textarea {
 }
 
 #banner.aracaju {
-	background-image: url("../images/banner-aracaju.png") !important;
+	background-image: none !important;
 }
 
 /*#banner > .inner {
