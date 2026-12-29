@@ -1,0 +1,2732 @@
+{
+ "table": {
+  "cols": [
+   {
+    "id": "A",
+    "label": "Dia*",
+    "type": "number",
+    "pattern": "0"
+   },
+   {
+    "id": "B",
+    "label": "Início*",
+    "type": "string"
+   },
+   {
+    "id": "C",
+    "label": "Identenficação/horário*",
+    "type": "string"
+   },
+   {
+    "id": "D",
+    "label": "Sala**",
+    "type": "string"
+   },
+   {
+    "id": "E",
+    "label": "Título",
+    "type": "string"
+   },
+   {
+    "id": "F",
+    "label": "Trilha**",
+    "type": "string"
+   },
+   {
+    "id": "G",
+    "label": "Tipo**",
+    "type": "string"
+   },
+   {
+    "id": "H",
+    "label": "Descrição",
+    "type": "string"
+   },
+   {
+    "id": "I",
+    "label": "Nome para Divulgação Palestrante 1",
+    "type": "string"
+   },
+   {
+    "id": "J",
+    "label": "Link Foto Palestrante 1",
+    "type": "string"
+   },
+   {
+    "id": "K",
+    "label": "Cargo Palestrante 1",
+    "type": "string"
+   },
+   {
+    "id": "L",
+    "label": "LinkedIn Palestrante 1",
+    "type": "string"
+   },
+   {
+    "id": "M",
+    "label": "Nome para Divulgação Palestrante 2",
+    "type": "string"
+   },
+   {
+    "id": "N",
+    "label": "Link Foto Palestrante 2",
+    "type": "string"
+   },
+   {
+    "id": "O",
+    "label": "Cargo Palestrante 2",
+    "type": "string"
+   },
+   {
+    "id": "P",
+    "label": "LinkedIn Palestrante 2",
+    "type": "string"
+   },
+   {
+    "id": "Q",
+    "label": "Capacidade",
+    "type": "string"
+   }
+  ],
+  "rows": [
+   {
+    "c": [
+     {
+      "v": 12
+     },
+     {
+      "v": "09:00"
+     },
+     {
+      "v": "identificacao-900"
+     },
+     {
+      "v": "Sala - Brasil"
+     },
+     {
+      "v": "Keynote Nacional - Rodrigo de Toledo"
+     },
+     {
+      "v": "Keynote"
+     },
+     {
+      "v": "Keynote"
+     },
+     null,
+     {
+      "v": "Rodrigo de Toledo"
+     },
+     {
+      "v": "/2026/assets/images/speakers/2026/rodrigo-toledo.jpg"
+     },
+     {
+      "v": "Founder"
+     },
+     {
+      "v": "https://www.linkedin.com/in/rodrigodetoledo/"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     null
+    ]
+   },
+   {
+    "c": [
+     {
+      "v": 12
+     },
+     {
+      "v": "11:00"
+     },
+     {
+      "v": "identificacao-1100-1"
+     },
+     {
+      "v": "Sala - Brasil"
+     },
+     {
+      "v": "O profissional que toda transformação precisa"
+     },
+     {
+      "v": "LEGM"
+     },
+     {
+      "v": "Palestra 30"
+     },
+     {
+      "v": "As transformações mais bem-sucedidas raramente acontecem por causa de um framework. Elas acontecem porque existem pessoas capazes de conectar áreas, construir confiança e mobilizar mudanças, mesmo sem autoridade formal.\n\nNesta palestra, compartilho experiências e aprendizados sobre as competências que tornam um profissional referência dentro das organizações e por que influência, conexão e colaboração são habilidades cada vez mais essenciais para liderar transformações."
+     },
+     {
+      "v": "Luana Mendes"
+     },
+     {
+      "v": "/2026/assets/images/speakers/2026/luana-mendes.jpg"
+     },
+     {
+      "v": "Agile Coach Lead"
+     },
+     {
+      "v": "https://www.linkedin.com/in/luamendes/"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     null
+    ]
+   },
+   {
+    "c": [
+     {
+      "v": 12
+     },
+     {
+      "v": "11:00"
+     },
+     {
+      "v": "identificacao-1100-3"
+     },
+     {
+      "v": "Sala - Cataratas do Iguaçu"
+     },
+     {
+      "v": "AI Fluency na prática"
+     },
+     {
+      "v": "FA"
+     },
+     {
+      "v": "Workshop 70"
+     },
+     {
+      "v": "A Deloitte devolveu dinheiro ao governo australiano. Advogados de Nova York foram sancionados. O problema não foi a IA, foi confundir texto fluente com julgamento válido. Um workshop com casos reais e uma tarefa sua do início ao fim."
+     },
+     {
+      "v": "Fernando Souza"
+     },
+     {
+      "v": "/2026/assets/images/speakers/2026/fernando-souza.jpg"
+     },
+     {
+      "v": "CTO"
+     },
+     {
+      "v": "http://br.linkedin.com/in/fernandohsouza"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     null
+    ]
+   },
+   {
+    "c": [
+     {
+      "v": 12
+     },
+     {
+      "v": "11:00"
+     },
+     {
+      "v": "identificacao-1100-2"
+     },
+     {
+      "v": "Sala - Tríplice Fronteira"
+     },
+     {
+      "v": "Quando tudo é prioridade, nada é ágil. Por que organizações ágeis escolhem melhor antes de fazer mais!"
+     },
+     {
+      "v": "RA"
+     },
+     {
+      "v": "Palestra 30"
+     },
+     {
+      "v": "Quando tudo é prioridade, nada é realmente ágil. Nesta palestra revisitaremos um dos princípios mais esquecidos da agilidade e mostraremos como estratégia, portfólio, governança, capacidade e modelos como Run, Change e Evolve ajudam organizações a fazer menos, entregar mais valor e tomar decisões melhores."
+     },
+     {
+      "v": "Jean Marcel Egles"
+     },
+     {
+      "v": "/2026/assets/images/speakers/2026/jean-marcel-egles.jpg"
+     },
+     {
+      "v": "Head de Business Agility"
+     },
+     {
+      "v": "https://www.linkedin.com/in/jean-marcel-egles/"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     null
+    ]
+   },
+   {
+    "c": [
+     {
+      "v": 12
+     },
+     {
+      "v": "11:30"
+     },
+     {
+      "v": "identificacao-1130-1"
+     },
+     {
+      "v": "Sala - Brasil"
+     },
+     {
+      "v": "Mudança não é só técnica: poder, símbolos e o lado invisível da transformação organizacional"
+     },
+     {
+      "v": "Convidado"
+     },
+     {
+      "v": "Palestra 30"
+     },
+     null,
+     {
+      "v": "Ravi Resck"
+     },
+     null,
+     null,
+     null,
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     null
+    ]
+   },
+   {
+    "c": [
+     {
+      "v": 12
+     },
+     {
+      "v": "11:30"
+     },
+     {
+      "v": "identificacao-1130-2"
+     },
+     {
+      "v": "Sala - Tríplice Fronteira"
+     },
+     {
+      "v": "Como Guiar a Evolução do Produto em um Mundo de Mudanças Tecnológicas Aceleradas?"
+     },
+     {
+      "v": "PFC"
+     },
+     {
+      "v": "Palestra 30"
+     },
+     {
+      "v": "Em um cenário onde novas tecnologias surgem a cada dia, manter seu produto relevante exige mais do que um bom backlog: é preciso visão estratégica e capacidade de adaptação. Nesta palestra, vamos explorar como antecipar tendências tecnológicas e incorporá-las ao roadmap sem perder a agilidade do time.\n\nVocê aprenderá práticas para criar roadmaps dinâmicos utilizando o modelo dos Três Horizontes da McKinsey, aplicando o forecasting de forma realista para equilibrar presente e futuro sem cair na armadilha do hype. Também discutiremos como testar novas ideias com rapidez e baixo custo através de experimentos enxutos e, principalmente, como blindar suas soluções contra a obsolescência. O objetivo é transformar a incerteza tecnológica em vantagem competitiva, garantindo que seu produto não apenas sobreviva, mas lidere o mercado."
+     },
+     {
+      "v": "Camila Bouth"
+     },
+     {
+      "v": "/2026/assets/images/speakers/2026/camila-bouth.png"
+     },
+     {
+      "v": "Gerente de Projetos"
+     },
+     {
+      "v": "https://www.linkedin.com/in/camilabouth/"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     null
+    ]
+   },
+   {
+    "c": [
+     {
+      "v": 12
+     },
+     {
+      "v": "12:00"
+     },
+     {
+      "v": "identificacao-1200-1"
+     },
+     {
+      "v": "Sala - Brasil"
+     },
+     {
+      "v": "Por que ninguém confia na sua priorização? Um case sobre como reduzir a subjetividade da priorização alinhando produto, cliente e stakeholders"
+     },
+     {
+      "v": "PFC"
+     },
+     {
+      "v": "Palestra 30"
+     },
+     {
+      "v": "Quem realmente deveria definir as prioridades: o cliente, o negócio ou o Product Manager? Você já ouviu da diretoria perguntas como \"Por que essa iniciativa ficou na frente da outra?\" ou \"Como sabemos que essa priorização está realmente alinhada à estratégia?\" Já tentou usar RICE ou WSJF e saiu com a sensação de que boa parte da pontuação foi um grande \"chutômetro\"?\n\nSe você é Agilista, PM ou GPM e enfrenta o desafio de equilibrar os interesses de clientes, stakeholders e produto em um cenário onde as ideias sempre superam a capacidade de entrega, esta palestra é para você.\n\nVenha conhecer um case real e totalmente replicável de priorização aplicado em um produto altamente estratégico. Você verá como estruturamos critérios objetivos e balanceados para reduzir a subjetividade, gerar confiança na alta liderança e transformar discussões políticas sobre prioridades em decisões transparentes, justificáveis e alinhadas à estratégia da organização"
+     },
+     {
+      "v": "Juliano Granadeiro"
+     },
+     {
+      "v": "/2026/assets/images/speakers/2026/juliano-granadeiro.png"
+     },
+     {
+      "v": "Agile Coach"
+     },
+     {
+      "v": "www.linkedin.com/in/julianogranadeiro"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     null
+    ]
+   },
+   {
+    "c": [
+     {
+      "v": 12
+     },
+     {
+      "v": "12:15"
+     },
+     {
+      "v": "identificacao-1215-3"
+     },
+     {
+      "v": "Sala - Cataratas do Iguaçu"
+     },
+     {
+      "v": "AI Prototype Workshop: do problema ao protótipo com Design Sprint e Lovable"
+     },
+     {
+      "v": "PFC"
+     },
+     {
+      "v": "Workshop 70"
+     },
+     {
+      "v": "Como usar IA para prototipar rápido sem pular o alinhamento necessário para gerar contexto de qualidade e boas decisões?\n\nNa era da IA, clareza é diferencial competitivo. Quem entende bem o problema e o objetivo cria melhores prompts, protótipos e produtos.\n\nNeste workshop pocket, você vai participar do caminho completo. Do problema no post-it ao protótipo navegável. Partimos de uma dor, construímos entendimento coletivo com técnicas de Design Sprint, e transformamos esse alinhamento em um protótipo de alta fidelidade, gerado com Lovable e publicado ao vivo.\n\nTimes ainda importam. Aqui a riqueza de um bom produto nasce da combinação entre diversidade de perspectivas e velocidade da IA. Usamos práticas de Design para colocar diferentes ideias na mesa antes de qualquer prompt. Com o problema validado, o Lovable acelera a criação. Do rabisco no papel ao protótipo publicado para ser testado.\n\nAo final, você terá uma resposta prática de como construir contexto compartilhado para gerar melhores protótipos com IA. Porque bons protótipos começam antes do primeiro prompt."
+     },
+     {
+      "v": "Mayra de Souza"
+     },
+     {
+      "v": "/2026/assets/images/speakers/2026/mayra-de-souza.jpg"
+     },
+     {
+      "v": "Enterprise Coach & Product Manager"
+     },
+     {
+      "v": "https://www.linkedin.com/in/mayrarodriguesdesouza/"
+     },
+     {
+      "v": "Mila Orrico"
+     },
+     {
+      "v": "/2026/assets/images/speakers/2026/mila-orrico.jpg"
+     },
+     {
+      "v": "Consultora e Product Builder"
+     },
+     {
+      "v": "https://www.linkedin.com/in/milaorrico/"
+     },
+     null
+    ]
+   },
+   {
+    "c": [
+     {
+      "v": 12
+     },
+     {
+      "v": "12:30"
+     },
+     {
+      "v": "identificacao-1230-1"
+     },
+     {
+      "v": "Sala - Brasil"
+     },
+     {
+      "v": "Quando os frameworks deixaram de ser suficientes: construindo um novo modelo operacional para gerar valor"
+     },
+     {
+      "v": "RA"
+     },
+     {
+      "v": "Palestra 30"
+     },
+     {
+      "v": "Frameworks ágeis transformaram o desenvolvimento de produtos, mas ainda não resolveram a conexão entre estratégia e execução. Conheça o case do PortoBank e como um novo modelo operacional acelerou a geração de valor por meio da gestão por fluxo, planejamento integrado e governança leve."
+     },
+     {
+      "v": "Isabel Fraga"
+     },
+     {
+      "v": "/2026/assets/images/speakers/2026/isabel-fraga.png"
+     },
+     {
+      "v": "Gerente de Agilidade"
+     },
+     {
+      "v": "https://www.linkedin.com/in/isabel-fraga-a1811926/"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     null
+    ]
+   },
+   {
+    "c": [
+     {
+      "v": 12
+     },
+     {
+      "v": "12:30"
+     },
+     {
+      "v": "identificacao-1230-2"
+     },
+     {
+      "v": "Sala - Tríplice Fronteira"
+     },
+     {
+      "v": "Da estratégia à operação: por que grandes transformações organizacionais fracassam"
+     },
+     {
+      "v": "LEGM"
+     },
+     {
+      "v": "Palestra 30"
+     },
+     {
+      "v": "Por que organizações que adotam Scrum, Kanban, Team Topologies e outros modelos obtêm resultados tão diferentes? Nesta palestra apresentarei um modelo de diagnóstico baseado em Rumelt, Galbraith, Kotter e Senge para identificar onde grandes transformações organizacionais perdem força entre a estratégia e a operação e como fortalecer sua sustentabilidade."
+     },
+     {
+      "v": "Wilians dos Santos Martins"
+     },
+     {
+      "v": "/2026/assets/images/speakers/2026/wilians-dos-santos-martins.jpg"
+     },
+     {
+      "v": "Agilista Especialista"
+     },
+     {
+      "v": "https://www.linkedin.com/in/wiliansmartins/"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     null
+    ]
+   },
+   {
+    "c": [
+     {
+      "v": 12
+     },
+     {
+      "v": "13:00"
+     },
+     {
+      "v": "identificacao-1300-1"
+     },
+     {
+      "v": "Sala - Brasil"
+     },
+     {
+      "v": "A IA entrou na squad. Como manter as pessoas no centro?"
+     },
+     {
+      "v": "FA"
+     },
+     {
+      "v": "Palestra 30"
+     },
+     null,
+     {
+      "v": "Miguel Ecar, MSc."
+     },
+     {
+      "v": "/2026/assets/images/speakers/2026/miguel-ecar.jpg"
+     },
+     null,
+     {
+      "v": "https://www.linkedin.com/in/ecarsm/"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     null
+    ]
+   },
+   {
+    "c": [
+     {
+      "v": 12
+     },
+     {
+      "v": "13:00"
+     },
+     {
+      "v": "identificacao-1300-2"
+     },
+     {
+      "v": "Sala - Tríplice Fronteira"
+     },
+     {
+      "v": "Da Tarefa ao Agente: Um Método Para Redesenhar a Execução do Trabalho na Era da IA"
+     },
+     {
+      "v": "FA"
+     },
+     {
+      "v": "Palestra 30"
+     },
+     {
+      "v": "Um método testado em operações reais para decompor processos administrativos até sua menor unidade executável — e decidir, com intenção, quem (ou o quê) deve executar cada parte do trabalho: pessoas, IA, agentes ou sistemas."
+     },
+     {
+      "v": "Leandro Sampaio"
+     },
+     {
+      "v": "/2026/assets/images/speakers/2026/leandro.png"
+     },
+     {
+      "v": "Criador do DVWAGE | Transformação Organizacional e Automação Inteligente de Operações"
+     },
+     {
+      "v": "https://www.linkedin.com/in/leandrodearaujosampaio/"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     null
+    ]
+   },
+   {
+    "c": [
+     {
+      "v": 12
+     },
+     {
+      "v": "13:40"
+     },
+     {
+      "v": "identificacao-1340"
+     },
+     null,
+     {
+      "v": "Almoço"
+     },
+     null,
+     {
+      "v": "Intervalo"
+     },
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "c": [
+     {
+      "v": 12
+     },
+     {
+      "v": "14:35"
+     },
+     {
+      "v": "identificacao-1435-1"
+     },
+     {
+      "v": "Sala - Brasil"
+     },
+     {
+      "v": "Gestão Pública 4.0: como Gamificação e IA aceleram resultados em times ágeis"
+     },
+     {
+      "v": "FA"
+     },
+     {
+      "v": "Palestra 30"
+     },
+     {
+      "v": "Como uma empresa de tecnologia para gestão pública utilizou gamificação, métricas ágeis e Inteligência Artificial para transformar a cultura organizacional de mais de 250 colaboradores? Conheça um case real de inovação, liderança e gestão baseada em dados que acelerou resultados e aproximou equipes."
+     },
+     {
+      "v": "Rodolfo Jordão"
+     },
+     {
+      "v": "/2026/assets/images/speakers/2026/rodolfo-jordao.jpg"
+     },
+     {
+      "v": "Diretor de Produto"
+     },
+     {
+      "v": "https://www.linkedin.com/in/rodolfojordao/"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     null
+    ]
+   },
+   {
+    "c": [
+     {
+      "v": 12
+     },
+     {
+      "v": "14:35"
+     },
+     {
+      "v": "identificacao-1435-3"
+     },
+     {
+      "v": "Sala - Cataratas do Iguaçu"
+     },
+     {
+      "v": "O que acontece quando Systems Thinking, Criatividade, Agilidade e IA Generativa trabalham juntos?"
+     },
+     {
+      "v": "FA"
+     },
+     {
+      "v": "Workshop 70"
+     },
+     {
+      "v": "A agilidade contemporânea exige mais do que processos; exige uma visão sistêmica. Neste workshop, exploraremos a convergência prática entre agilidade, Systems Thinking, criatividade humana e IA Generativa. Aprenda a transformar gargalos organizacionais em fluxos adaptativos usando a IA como parceiro de pensamento. Saia com um roteiro prático para potencializar a tomada de decisão estratégica."
+     },
+     {
+      "v": "Judith Mendoza"
+     },
+     {
+      "v": "/2026/assets/images/speakers/2026/judith-mendoza.jpg"
+     },
+     {
+      "v": "Analista Senior de TI"
+     },
+     {
+      "v": "https://www.linkedin.com/in/judithpm/"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     null
+    ]
+   },
+   {
+    "c": [
+     {
+      "v": 12
+     },
+     {
+      "v": "14:35"
+     },
+     {
+      "v": "identificacao-1435-2"
+     },
+     {
+      "v": "Sala - Tríplice Fronteira"
+     },
+     {
+      "v": "Além do Scrum Master: Como Fazer a Agilidade Trazer Resultado Real para o Negócio"
+     },
+     {
+      "v": "LEGM"
+     },
+     {
+      "v": "Palestra 30"
+     },
+     {
+      "v": "A diretoria não quer saber quantas retrospectivas seu time rodou ou quantos post-its estão no quadro; ela quer ver resultado na última linha do balanço. Se você quer ir além do papel tradicional de Scrum Master e transformar a agilidade em um motor de eficiência real, esta palestra é para você. Venha descobrir a diferença entre o \"Agilista de Crachá\" e o \"Agilista de Valor\", aprenda a mapear dores financeiras no seu fluxo e descubra como conversar com diretores falando a língua deles: ROI, eficiência e entrega de valor."
+     },
+     {
+      "v": "Luciano Oliveira"
+     },
+     {
+      "v": "/2026/assets/images/speakers/2026/luciano-oliveira.jpg"
+     },
+     {
+      "v": "Agilista"
+     },
+     {
+      "v": "https://www.linkedin.com/in/lucianogo/"
+     },
+     {
+      "v": "Luiz Gonçalves (Foca)"
+     },
+     {
+      "v": "/2026/assets/images/speakers/2026/foca.jpg"
+     },
+     {
+      "v": "Consultor"
+     },
+     {
+      "v": "https://www.linkedin.com/in/luizofoca/"
+     },
+     null
+    ]
+   },
+   {
+    "c": [
+     {
+      "v": 12
+     },
+     {
+      "v": "15:05"
+     },
+     {
+      "v": "identificacao-1505-2"
+     },
+     {
+      "v": "Sala - Tríplice Fronteira"
+     },
+     {
+      "v": "Da estratégia à experiência: construindo roadmaps com OKRs, NPS e Fit for Purpose"
+     },
+     {
+      "v": "PFC"
+     },
+     {
+      "v": "Palestra 30"
+     },
+     {
+      "v": "Toda empresa adora falar de estratégia — sobretudo quando ninguém precisa mostrar como ela sobrevive ao trimestre seguinte. Nesta palestra, vamos abrir os bastidores da Improvee e mostrar como conectamos um grande objetivo de longo prazo a OKRs trimestrais, remuneração variável, planejamento bimestral, NPS, Fit for Purpose e roadmap. Sem receita de bolo, sem agilidade de palco e sem fingir que métricas eliminam conflitos. Apenas as escolhas, tensões e dores reais de quem precisa ensinar agilidade enquanto tenta construir uma empresa ágil em um momento que a própria agilidade é questionável."
+     },
+     {
+      "v": "Anderson Hummel"
+     },
+     {
+      "v": "/2026/assets/images/speakers/2026/anderson-hummel.jpg"
+     },
+     {
+      "v": "CEO"
+     },
+     {
+      "v": "https://www.linkedin.com/in/andersonhummel/"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     null
+    ]
+   },
+   {
+    "c": [
+     {
+      "v": 12
+     },
+     {
+      "v": "15:35"
+     },
+     {
+      "v": "identificacao-1535-1"
+     },
+     {
+      "v": "Sala - Brasil"
+     },
+     {
+      "v": "Tendências em Gestão e Usos de Inteligência Artificial"
+     },
+     {
+      "v": "Convidado"
+     },
+     {
+      "v": "Palestra 30"
+     },
+     null,
+     {
+      "v": "Dairton Bassi"
+     },
+     {
+      "v": "/2026/assets/images/speakers/2026/dairton-bassi.jpg"
+     },
+     {
+      "v": "CEO"
+     },
+     {
+      "v": "https://www.linkedin.com/in/dairtonbassi/"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     null
+    ]
+   },
+   {
+    "c": [
+     {
+      "v": 12
+     },
+     {
+      "v": "15:35"
+     },
+     {
+      "v": "identificacao-1535-2"
+     },
+     {
+      "v": "Sala - Tríplice Fronteira"
+     },
+     {
+      "v": "Inovando na Gestão de Inovação: O Modelo Ágil do CENPES para estruturar processos de PD&I"
+     },
+     {
+      "v": "LEGM"
+     },
+     {
+      "v": "Palestra 30"
+     },
+     {
+      "v": "Como utilizar práticas ágeis de time e em escala na gestão de processos de PD&I: o desafio de orquestrar a interdependência entre Processos, Software e Laboratórios, tratando o Processo como Produto para transformar a governança em um fluxo de valor contínuo. Se você busca agilidade organizacional que integra diferentes mundos, essa palestra é para você!"
+     },
+     {
+      "v": "Andreya Prestes"
+     },
+     {
+      "v": "/2026/assets/images/speakers/2026/andreya-prestes.jpg"
+     },
+     {
+      "v": "Engenheira Eletricista"
+     },
+     {
+      "v": "https://www.linkedin.com/in/andreya-prestes-360b38b/"
+     },
+     {
+      "v": "Patricia Hajdu"
+     },
+     {
+      "v": "/2026/assets/images/speakers/2026/patricia-hajdu.jpg"
+     },
+     {
+      "v": "Gerente Setorial de Portfólio, Produtos e Direcionadores"
+     },
+     {
+      "v": "https://www.linkedin.com/in/patriciahajdu?utm_source=share_via&utm_content=profile&utm_medium=member_ios"
+     },
+     null
+    ]
+   },
+   {
+    "c": [
+     {
+      "v": 12
+     },
+     {
+      "v": "16:05"
+     },
+     {
+      "v": "identificacao-1605"
+     },
+     null,
+     {
+      "v": "Coffee break"
+     },
+     null,
+     {
+      "v": "Intervalo"
+     },
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "c": [
+     {
+      "v": 12
+     },
+     {
+      "v": "16:30"
+     },
+     {
+      "v": "identificacao-1630"
+     },
+     {
+      "v": "Sala - Brasil"
+     },
+     {
+      "v": "Keynote Internacional - Manuel Pais"
+     },
+     {
+      "v": "Keynote"
+     },
+     {
+      "v": "Keynote"
+     },
+     null,
+     {
+      "v": "Manuel Pais"
+     },
+     {
+      "v": "/2026/assets/images/manuel_pais.jpeg"
+     },
+     null,
+     {
+      "v": "https://www.linkedin.com/in/manuelpais/"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     null
+    ]
+   },
+   {
+    "c": [
+     {
+      "v": 12
+     },
+     {
+      "v": "17:30"
+     },
+     {
+      "v": "identificacao-1730-1"
+     },
+     {
+      "v": "Sala - Brasil"
+     },
+     {
+      "v": "Construí um copiloto para gerentes de projetos. Descobri que o gargalo era eu."
+     },
+     {
+      "v": "FA"
+     },
+     {
+      "v": "Palestra 30"
+     },
+     {
+      "v": "Construí um copiloto baseado na minha própria forma de trabalhar como gerente de projetos. Descobri que a maior contribuição da IA não foi fazer meu trabalho mais rápido, mas mudar completamente qual passou a ser o meu trabalho."
+     },
+     {
+      "v": "Luiz Eduardo Labriola"
+     },
+     {
+      "v": "/2026/assets/images/speakers/2026/luiz-eduardo-labriola.jpg"
+     },
+     {
+      "v": "Delivery Manager"
+     },
+     {
+      "v": "https://www.linkedin.com/in/luizeduardolabriola/"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     null
+    ]
+   },
+   {
+    "c": [
+     {
+      "v": 12
+     },
+     {
+      "v": "17:30"
+     },
+     {
+      "v": "identificacao-1730-3"
+     },
+     {
+      "v": "Sala - Cataratas do Iguaçu"
+     },
+     {
+      "v": "Do Delegation Poker ao Delegation Board: Desenvolvendo Competências e Autonomia em Times Ágeis"
+     },
+     {
+      "v": "LEGM"
+     },
+     {
+      "v": "Workshop 70"
+     },
+     {
+      "v": "Como desenvolver competências, ampliar autonomia e acelerar o aprendizado sem comprometer a entrega? Neste workshop 100% vivencial, você conhecerá o Delegation Board, uma abordagem visual inspirada no Delegation Poker para tornar visíveis conhecimentos críticos, identificar lacunas de desenvolvimento e construir planos de evolução baseados em baby steps. Saia com um método prático e replicável para fortalecer lideranças, desenvolver equipes e construir organizações mais adaptativas e resilientes."
+     },
+     {
+      "v": "Fernando Santana"
+     },
+     {
+      "v": "/2026/assets/images/speakers/2026/fernando-santana.png"
+     },
+     {
+      "v": "Consultor"
+     },
+     {
+      "v": "https://www.linkedin.com/in/fdsantana"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     null
+    ]
+   },
+   {
+    "c": [
+     {
+      "v": 12
+     },
+     {
+      "v": "17:30"
+     },
+     {
+      "v": "identificacao-1730-2"
+     },
+     {
+      "v": "Sala - Tríplice Fronteira"
+     },
+     {
+      "v": "Maturidade de Práticas: escalando a melhoria contínua no Grupo Boticário"
+     },
+     {
+      "v": "RA"
+     },
+     {
+      "v": "Palestra 30"
+     },
+     {
+      "v": "Como diagnosticar a maturidade de uma estrutura com 2.500 pessoas e alavancar iniciativas de melhoria cross-estrutura? Neste case, descubra como rompemos a dependência de especialistas ao descentralizar o assessment ágil, com foco estrito nas práticas de gestão de fluxo]. Mostraremos como utilizamos a IA para escalar a construção da plataforma, garantindo a cada nível hierárquico o acesso à visão consolidada e estratégica de suas respectivas áreas."
+     },
+     {
+      "v": "Reinaldo Yoshio Simizu"
+     },
+     {
+      "v": "/2026/assets/images/speakers/2026/reinaldo-yoshio-simizu.jpg"
+     },
+     {
+      "v": "Agile Specialist"
+     },
+     {
+      "v": "linkedin.com/in/reinaldo-simizu"
+     },
+     {
+      "v": "Raul Almeida"
+     },
+     {
+      "v": "/2026/assets/images/speakers/2026/raul-almeida.jpg"
+     },
+     {
+      "v": "Agile Specialist"
+     },
+     {
+      "v": "https://www.linkedin.com/in/raulalves1"
+     },
+     null
+    ]
+   },
+   {
+    "c": [
+     {
+      "v": 12
+     },
+     {
+      "v": "18:00"
+     },
+     {
+      "v": "identificacao-1800-1"
+     },
+     {
+      "v": "Sala - Brasil"
+     },
+     {
+      "v": "Do upstream ao deploy: como automatizar o downstream sem remover os gates humanos"
+     },
+     {
+      "v": "FA"
+     },
+     {
+      "v": "Palestra 30"
+     },
+     {
+      "v": "Um caso real sobre transformar o caminho entre demanda e produção em um fluxo auditável, acionado por eventos e assistido por agentes de IA — com QA automático, limites de autonomia e gates humanos onde a\n  decisão importa."
+     },
+     {
+      "v": "Alan Oliveira"
+     },
+     {
+      "v": "/2026/assets/images/speakers/2026/alan-oliveira.jpg"
+     },
+     {
+      "v": "Ai Agile Champion"
+     },
+     {
+      "v": "https://www.linkedin.com/in/alan-oliveira-6b9aa715/"
+     },
+     {
+      "v": "Andre Molero"
+     },
+     {
+      "v": "/2026/assets/images/speakers/2026/andre-molero.jpg"
+     },
+     {
+      "v": "Agile"
+     },
+     {
+      "v": "https://www.linkedin.com/in/andremolero/"
+     },
+     null
+    ]
+   },
+   {
+    "c": [
+     {
+      "v": 12
+     },
+     {
+      "v": "18:00"
+     },
+     {
+      "v": "identificacao-1800-2"
+     },
+     {
+      "v": "Sala - Tríplice Fronteira"
+     },
+     {
+      "v": "Quando a Estratégia Encontra a Regulação: conectando estratégia e operação com OKRs na Novo Nordisk"
+     },
+     {
+      "v": "LEGM"
+     },
+     {
+      "v": "Palestra 30"
+     },
+     {
+      "v": "Como conectar estratégia e operação em uma indústria farmacêutica altamente regulamentada? Compartilharemos uma experiência prática de implementação de OKRs que aproximou liderança e equipes, transformou grandes iniciativas em entregas incrementais de valor e gerou resultados expressivos em qualidade, estabilidade operacional e eficiência."
+     },
+     {
+      "v": "Amanda Andrade"
+     },
+     {
+      "v": "/2026/assets/images/speakers/2026/amanda-andrade.png"
+     },
+     {
+      "v": "Agile Coach"
+     },
+     {
+      "v": "https://www.linkedin.com/in/amandaafonseca/"
+     },
+     {
+      "v": "Aline Narducci"
+     },
+     {
+      "v": "/2026/assets/images/speakers/2026/aline-narducci.png"
+     },
+     {
+      "v": "Associate Director"
+     },
+     {
+      "v": "https://www.linkedin.com/in/alinenarducci/"
+     },
+     null
+    ]
+   },
+   {
+    "c": [
+     {
+      "v": 12
+     },
+     {
+      "v": "18:30"
+     },
+     {
+      "v": "identificacao-1830-1"
+     },
+     {
+      "v": "Sala - Brasil"
+     },
+     {
+      "v": "Painel Executivo: Liderança, Gestão da Estratégia e Gestão da Mudança"
+     },
+     {
+      "v": "Patrocinador"
+     },
+     {
+      "v": "Palestra 30"
+     },
+     null,
+     {
+      "v": "Cristiano Gomes"
+     },
+     null,
+     {
+      "v": "Fundador e CEO"
+     },
+     null,
+     {
+      "v": "Jose JR"
+     },
+     {
+      "v": "/2026/assets/images/speakers/2026/jose-jr.png"
+     },
+     {
+      "v": "Strategy to Execution & Head of Partnerships Americas"
+     },
+     {
+      "v": "https://www.linkedin.com/in/realjosejr/"
+     },
+     null
+    ]
+   },
+   {
+    "c": [
+     {
+      "v": 13
+     },
+     {
+      "v": "09:00"
+     },
+     {
+      "v": "identificacao-900"
+     },
+     {
+      "v": "Sala - Brasil"
+     },
+     {
+      "v": "Keynote Nacional - Annelise Gripp"
+     },
+     {
+      "v": "Keynote"
+     },
+     {
+      "v": "Keynote"
+     },
+     null,
+     {
+      "v": "Annelise Gripp"
+     },
+     {
+      "v": "/2026/assets/images/annelise_gripp.jpg"
+     },
+     null,
+     {
+      "v": "https://www.linkedin.com/in/annelisegripp/"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     null
+    ]
+   },
+   {
+    "c": [
+     {
+      "v": 13
+     },
+     {
+      "v": "10:15"
+     },
+     {
+      "v": "identificacao-1015"
+     },
+     null,
+     {
+      "v": "Coffee break"
+     },
+     null,
+     {
+      "v": "Intervalo"
+     },
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "c": [
+     {
+      "v": 13
+     },
+     {
+      "v": "10:45"
+     },
+     {
+      "v": "identificacao-1045-1"
+     },
+     {
+      "v": "Sala - Brasil"
+     },
+     {
+      "v": "Encontre-se na Carreira de Produto: Capabilities e Expectativas para Cada Nível e a Jornada do P.O"
+     },
+     {
+      "v": "PFC"
+     },
+     {
+      "v": "Palestra 30"
+     },
+     {
+      "v": "Sente que a sopa de letrinhas da área de produto (Analista, PO, PM, Especialista) mais confunde do que ajuda a entender sua própria carreira? Afinal, no dia a dia, todos compartilham a responsabilidade de Product Owner em diferentes escalas.\n\nBaseada no artigo do palestrante para a Scrum.org, esta palestra vem para simplificar. Vamos desmistificar os títulos de mercado e apresentar de forma clara o que cada profissional de produto entrega em termos de execução, escopo e autonomia em cada nível. Venha entender em qual estágio da jornada você está e receba um mapa simples para acelerar seu crescimento profissional!"
+     },
+     {
+      "v": "Matheus Reis"
+     },
+     {
+      "v": "/2026/assets/images/speakers/2026/matheus-reis.jpg"
+     },
+     {
+      "v": "Founder | Professional Scrum Trainer"
+     },
+     {
+      "v": "https://www.linkedin.com/in/matheusreisg"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     null
+    ]
+   },
+   {
+    "c": [
+     {
+      "v": 13
+     },
+     {
+      "v": "10:45"
+     },
+     {
+      "v": "identificacao-1045-3"
+     },
+     {
+      "v": "Sala - Cataratas do Iguaçu"
+     },
+     {
+      "v": "IA com Propósito: Orquestrando a Escolha e o Uso Intencional da Inteligência Artificial"
+     },
+     {
+      "v": "FA"
+     },
+     {
+      "v": "Workshop 70"
+     },
+     {
+      "v": "Como garantir que a AI gere valor real e estratégico para o seu negócio sem perder o toque humano? ?? Workshop prático e mão na massa com um canvas visual projetado para alinhar a adoção da IA aos objetivos da sua empresa."
+     },
+     {
+      "v": "Davi Fontebasso"
+     },
+     {
+      "v": "/2026/assets/images/speakers/2026/davi-fontebasso-marques-de-almeida-davifma.jpg"
+     },
+     {
+      "v": "Agilista e Gerente de Produto"
+     },
+     {
+      "v": "https://www.linkedin.com/in/davifma/"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     null
+    ]
+   },
+   {
+    "c": [
+     {
+      "v": 13
+     },
+     {
+      "v": "10:45"
+     },
+     {
+      "v": "identificacao-1045-2"
+     },
+     {
+      "v": "Sala - Tríplice Fronteira"
+     },
+     {
+      "v": "Agilidade depois dos Agilistas: Uma nova Esperança"
+     },
+     {
+      "v": "FA"
+     },
+     {
+      "v": "Palestra 30"
+     },
+     {
+      "v": "Se o agilista morreu, o que sobrou da agilidade? Esta palestra revisita a origem do movimento e mostra, com dados, que a resposta nunca dependeu de um cargo dedicado. A partir de um raio-x nos próprios signatários do Manifesto e de um case real em andamento, chegamos a uma tese direta: agilidade não acabou, ela mudou de endereço. Para quem está cansado de cerimônias sem impacto e quer voltar a resolver problemas reais de negócio."
+     },
+     {
+      "v": "Alisson Fernandes"
+     },
+     {
+      "v": "/2026/assets/images/speakers/2026/alisson-fernandes.jpg"
+     },
+     {
+      "v": "Diretor Executivo"
+     },
+     {
+      "v": "https://www.linkedin.com/in/alissondf/"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     null
+    ]
+   },
+   {
+    "c": [
+     {
+      "v": 13
+     },
+     {
+      "v": "11:15"
+     },
+     {
+      "v": "identificacao-1115-1"
+     },
+     {
+      "v": "Sala - Brasil"
+     },
+     {
+      "v": "IA não vai substituir quem lidera entrega. Ainda."
+     },
+     {
+      "v": "FA"
+     },
+     {
+      "v": "Palestra 30"
+     },
+     {
+      "v": "O Gartner perguntou a 700 CIOs como seria o trabalho de TI em 2030. A\nresposta mais desconfortável não foi sobre o que a IA vai fazer — foi que 0%\ndo trabalho será feito sem ela. \nA maioria das organizações ainda trata IA como projeto no roadmap. Enquanto\nisso, acumula uma dívida que ninguém está medindo: a dívida de operating\nmodel.\nUma conversa sobre o que muda no papel de quem lidera entrega quando a IA\ndeixa de ser pauta de inovação e vira infraestrutura de decisão. Com\nframework aplicável, não com previsão de futuro."
+     },
+     {
+      "v": "Andre Luiz Costa"
+     },
+     {
+      "v": "/2026/assets/images/speakers/2026/andre-luiz-costa.png"
+     },
+     {
+      "v": "Release Train Engineer & Transition to Sustainment Lead"
+     },
+     {
+      "v": "https://www.linkedin.com/in/andrelmcosta"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     null
+    ]
+   },
+   {
+    "c": [
+     {
+      "v": 13
+     },
+     {
+      "v": "11:15"
+     },
+     {
+      "v": "identificacao-1115-2"
+     },
+     {
+      "v": "Sala - Tríplice Fronteira"
+     },
+     {
+      "v": "O GPS de Produto: Como Alinhar Roadmap, Release Plan e Cronograma Sem Bater o Carro"
+     },
+     {
+      "v": "PFC"
+     },
+     {
+      "v": "Palestra 30"
+     },
+     {
+      "v": "Quantas vezes você já viu um Roadmap virar um Cronograma engessado, ou o time se perder em entregas sem entender o destino final? O segredo não é escolher um deles, mas saber calibrar o seu GPS de Produto. Nesta palestra, vamos pegar a estrada e entender como o Roadmap (nosso destino), o Release Plan (nossas paradas) e o Cronograma (nosso itinerário) coexistirem sem causar um acidente de percurso. Venha descobrir como desenhar essas três visões e como apresentar o artefato certo para o público certo — do time de engenharia à diretoria."
+     },
+     {
+      "v": "Luciano Oliveira"
+     },
+     {
+      "v": "/2026/assets/images/speakers/2026/luciano-oliveira.jpg"
+     },
+     {
+      "v": "Agilista"
+     },
+     {
+      "v": "https://www.linkedin.com/in/lucianogo/"
+     },
+     {
+      "v": "Andre Cipolini"
+     },
+     {
+      "v": "/2026/assets/images/speakers/2026/andre-cipolini.jpg"
+     },
+     {
+      "v": "Agilista"
+     },
+     {
+      "v": "https://www.linkedin.com/in/andrecipolini/"
+     },
+     null
+    ]
+   },
+   {
+    "c": [
+     {
+      "v": 13
+     },
+     {
+      "v": "11:45"
+     },
+     {
+      "v": "identificacao-1145-1"
+     },
+     {
+      "v": "Sala - Brasil"
+     },
+     {
+      "v": "O gargalo mudou de lugar: Agilidade na era em que produzir deixou de ser o gargalo."
+     },
+     {
+      "v": "FA"
+     },
+     {
+      "v": "Palestra 30"
+     },
+     {
+      "v": "Seu time entrega mais do que nunca. Mas o valor não acompanha. E se o problema não for a IA? E se o gargalo tiver mudado de lugar? Nesta palestra, Thais Gloria apresenta uma hipótese provocadora sobre a próxima evolução da Agilidade: quando produzir deixa de ser a parte mais difícil, e papéis, métricas, liderança e governança também precisam evoluir. Não é uma palestra sobre ferramentas. É uma conversa sobre a pergunta que pode definir o próximo capítulo da Agilidade."
+     },
+     {
+      "v": "Thais Gloria"
+     },
+     {
+      "v": "/2026/assets/images/speakers/2026/thais-gloria.jpg"
+     },
+     {
+      "v": "Gerente de Business Agility"
+     },
+     {
+      "v": "https://www.linkedin.com/in/thaisgloria/"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     null
+    ]
+   },
+   {
+    "c": [
+     {
+      "v": 13
+     },
+     {
+      "v": "11:45"
+     },
+     {
+      "v": "identificacao-1145-2"
+     },
+     {
+      "v": "Sala - Tríplice Fronteira"
+     },
+     {
+      "v": "Aprender antes de inovar: construindo capacidade de inovação em Saúde do Trabalhador na Petrobras"
+     },
+     {
+      "v": "RA"
+     },
+     {
+      "v": "Palestra 30"
+     },
+     {
+      "v": "Como construir capacidade de inovação em uma área corporativa altamente técnica, regulada e orientada por compromissos estratégicos? A partir da implantação do Laboratório de Inovação em Saúde (LISA) da Petrobras, esta palestra compartilha aprendizados sobre governança, priorização, geração de valor e experimentação em contexto real. Mais do que um relato sobre um laboratório, é uma reflexão sobre como organizações aprendem a inovar quando precisam conciliar descoberta, expectativas de entrega e transformação cultural."
+     },
+     {
+      "v": "Fernanda Monsores"
+     },
+     {
+      "v": "/2026/assets/images/speakers/2026/fernanda-monsores.jpg"
+     },
+     {
+      "v": "Profissional Sênior"
+     },
+     {
+      "v": "linkedin.com/in/fernanda-monsores"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     null
+    ]
+   },
+   {
+    "c": [
+     {
+      "v": 13
+     },
+     {
+      "v": "12:00"
+     },
+     {
+      "v": "identificacao-1200-3"
+     },
+     {
+      "v": "Sala - Cataratas do Iguaçu"
+     },
+     {
+      "v": "Business Strategy Canvas: aprenda a estruturar o pensamento antes de definir seus OKRs"
+     },
+     {
+      "v": "LEGM"
+     },
+     {
+      "v": "Workshop 70"
+     },
+     {
+      "v": "Muitos OKRs fracassam antes mesmo de serem escritos. Neste workshop, você assumirá o papel de Business Owner para estruturar uma iniciativa de negócio com o Business Strategy Canvas, conectando resultados, capacidades, recursos e geração de valor. Durante a prática, um agente de IA atuará como Agile Business Coach, desafiando suas escolhas e apoiando a construção de uma hipótese estratégica mais coerente."
+     },
+     {
+      "v": "Luiz C. Parzianello"
+     },
+     {
+      "v": "/2026/assets/images/speakers/2026/luiz-c-parzianello.jpg"
+     },
+     {
+      "v": "Diretor"
+     },
+     {
+      "v": "https://www.linkedin.com/in/luizparzianello/"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     null
+    ]
+   },
+   {
+    "c": [
+     {
+      "v": 13
+     },
+     {
+      "v": "12:15"
+     },
+     {
+      "v": "identificacao-1215-1"
+     },
+     {
+      "v": "Sala - Brasil"
+     },
+     {
+      "v": "O problema não é o OKR. É tudo o que fizemos com ele."
+     },
+     {
+      "v": "RA"
+     },
+     {
+      "v": "Palestra 30"
+     },
+     {
+      "v": "Sua empresa tem OKRs?\n\nOu apenas uma lista de indicadores que alguém preenche uma vez por trimestre?\n\nNesta palestra vamos discutir um problema que poucas organizações admitem: o desafio não é implementar OKRs, mas impedir que eles percam relevância.\n\nCompartilharemos aprendizados, erros e dilemas encontrados na adoção da prática, mostrando como pequenas decisões, como transformar tudo em KPI, abandonar os check-ins ou criar objetivos que não influenciam decisões, fazem com que uma ferramenta criada para conectar estratégia e execução se torne apenas mais um ritual corporativo.\n\nSe você já participou de reuniões em que ninguém lembrava quais eram os OKRs do time, essa conversa provavelmente é para você."
+     },
+     {
+      "v": "Thayna Sousa"
+     },
+     {
+      "v": "/2026/assets/images/speakers/2026/thayna-sousa.jpg"
+     },
+     {
+      "v": "Gerente de Processos Ágeis"
+     },
+     {
+      "v": "https://www.linkedin.com/in/thayna-mesquita-5365926b/"
+     },
+     {
+      "v": "Alex Rocha"
+     },
+     {
+      "v": "/2026/assets/images/speakers/2026/alex-rocha.jpg"
+     },
+     {
+      "v": "Portfolio Manager"
+     },
+     {
+      "v": "https://www.linkedin.com/in/alexmachadodarocha/"
+     },
+     null
+    ]
+   },
+   {
+    "c": [
+     {
+      "v": 13
+     },
+     {
+      "v": "12:15"
+     },
+     {
+      "v": "identificacao-1215-2"
+     },
+     {
+      "v": "Sala - Tríplice Fronteira"
+     },
+     {
+      "v": "O Cliente Não Compra Funcionalidades. Compra Soluções."
+     },
+     {
+      "v": "PFC"
+     },
+     {
+      "v": "Palestra 30"
+     },
+     {
+      "v": "E se o maior problema do seu produto não fosse a tecnologia, mas a forma como as decisões são tomadas? Nesta palestra, você será convidado a repensar o conceito de foco no cliente e descobrir por que produtos de sucesso não nascem de listas de requisitos, mas da compreensão profunda das necessidades das pessoas. Por meio de experiências reais, reflexões e exemplos práticos, vamos explorar como conectar estratégia, descoberta e execução para criar soluções que geram valor de verdade. Afinal, clientes não compram funcionalidades. Compram soluções para seus problemas."
+     },
+     {
+      "v": "Italo Oliveira"
+     },
+     {
+      "v": "/2026/assets/images/speakers/2026/italo-oliveira.jpg"
+     },
+     {
+      "v": "Produto (Product Manager, Product Owner, UX, etc)"
+     },
+     {
+      "v": "https://www.linkedin.com/in/italo-r-oliveira/"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     null
+    ]
+   },
+   {
+    "c": [
+     {
+      "v": 13
+     },
+     {
+      "v": "12:45"
+     },
+     {
+      "v": "identificacao-1245-1"
+     },
+     {
+      "v": "Sala - Brasil"
+     },
+     {
+      "v": "Agilidade sem Fronteiras: Gestão de vendas e desafios logísticos em ilhas no Pará"
+     },
+     {
+      "v": "RA"
+     },
+     {
+      "v": "Palestra 30"
+     },
+     {
+      "v": "Como validar um modelo de negócio e rodar um software de gestão onde o transporte depende das marés e a internet falha? Venha conhecer este case real do Pará, onde aplicamos os fundamentos da agilidade para transformar a gestão de vendas e a operação logística de associações de comerciantes em ilhas da região Norte. Uma história real de Product Discovery e validação de MVP em cenários extremos, provando que a transformação digital gera eficiência onde os frameworks tradicionais não chegam prontos."
+     },
+     {
+      "v": "Rachel Espinola"
+     },
+     {
+      "v": "/2026/assets/images/speakers/2026/rachel-e.jpg"
+     },
+     {
+      "v": "GERENTE DE PROGETOS E PRODUTOS"
+     },
+     {
+      "v": "www.linkedin.com/in/rachel-espindola"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     null
+    ]
+   },
+   {
+    "c": [
+     {
+      "v": 13
+     },
+     {
+      "v": "12:45"
+     },
+     {
+      "v": "identificacao-1245-2"
+     },
+     {
+      "v": "Sala - Tríplice Fronteira"
+     },
+     {
+      "v": "NORTE: um framework estratégico para roadmaps vivos"
+     },
+     {
+      "v": "PFC"
+     },
+     {
+      "v": "Palestra 30"
+     },
+     {
+      "v": "Como criar roadmaps que realmente ajudam times e clientes a tomar melhores decisões ao invés de serem apenas planos bonitos no papel?\n\nNesta palestra, apresento o NORTE: um framework estratégico para roadmaps vivos, criado a partir de mais de 10 anos liderando times, produtos e iniciativas de transformação. A proposta é mostrar como roadmaps podem ser poderosas ferramentas de entrega de valor, comunicação e alinhamento estratégico para clientes, liderança e times."
+     },
+     {
+      "v": "Priscila Wollmann"
+     },
+     {
+      "v": "/2026/assets/images/speakers/2026/priscila-wollmann.jpg"
+     },
+     {
+      "v": "Portifolio Manager"
+     },
+     {
+      "v": "www.linkedin.com/in/priscila-wollmann"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     null
+    ]
+   },
+   {
+    "c": [
+     {
+      "v": 13
+     },
+     {
+      "v": "13:10"
+     },
+     {
+      "v": "identificacao-1310"
+     },
+     null,
+     {
+      "v": "Almoço"
+     },
+     null,
+     {
+      "v": "Intervalo"
+     },
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "c": [
+     {
+      "v": 13
+     },
+     {
+      "v": "14:20"
+     },
+     {
+      "v": "identificacao-1420-1"
+     },
+     {
+      "v": "Sala - Brasil"
+     },
+     {
+      "v": "Como evitar as armadilhas da definição da estratégia?"
+     },
+     {
+      "v": "LEGM"
+     },
+     {
+      "v": "Palestra 30"
+     },
+     {
+      "v": "Toda empresa acredita que o problema está na execução. E se o erro estiver muito antes disso? Nesta palestra, Jose JR revela os padrões que fazem estratégias fracassarem, mesmo quando as equipes trabalham cada vez mais. Uma reflexão provocativa sobre foco, alinhamento e como transformar estratégia em resultados reais."
+     },
+     {
+      "v": "Jose JR"
+     },
+     {
+      "v": "/2026/assets/images/speakers/2026/jose-jr.png"
+     },
+     {
+      "v": "Strategy to Execution & Head of Partnerships Americas"
+     },
+     {
+      "v": "https://www.linkedin.com/in/realjosejr/"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     null
+    ]
+   },
+   {
+    "c": [
+     {
+      "v": 13
+     },
+     {
+      "v": "14:20"
+     },
+     {
+      "v": "identificacao-1420-3"
+     },
+     {
+      "v": "Sala - Cataratas do Iguaçu"
+     },
+     {
+      "v": "Liderando a Transformação: Estratégia, Gestão da Mudança e Execução em um Mundo Impulsionado por IA"
+     },
+     {
+      "v": "LEGM"
+     },
+     {
+      "v": "Workshop 70"
+     },
+     {
+      "v": "Toda empresa quer se transformar, mas poucas conseguem conectar estratégia, liderança e execução. Neste workshop imersivo, você enfrentará desafios reais de transformação organizacional, tomará decisões sob pressão, lidará com resistência à mudança e construirá um plano estratégico para gerar resultados sustentáveis. Uma experiência prática para líderes que desejam conduzir mudanças em um mundo cada vez mais complexo e impulsionado por IA."
+     },
+     {
+      "v": "Alan Mendes"
+     },
+     {
+      "v": "/2026/assets/images/speakers/2026/alan-mendes.jpg"
+     },
+     {
+      "v": "Manager de Arquitetura, DevOps e Produtos Digitais"
+     },
+     {
+      "v": "https://www.linkedin.com/in/alanmendes/"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     null
+    ]
+   },
+   {
+    "c": [
+     {
+      "v": 13
+     },
+     {
+      "v": "14:20"
+     },
+     {
+      "v": "identificacao-1420-2"
+     },
+     {
+      "v": "Sala - Tríplice Fronteira"
+     },
+     {
+      "v": "Julgamento é o novo moat: o que ainda separa quem usa IA de quem ainda importa"
+     },
+     {
+      "v": "PFC"
+     },
+     {
+      "v": "Palestra 30"
+     },
+     {
+      "v": "O que a IA faz é inteligência. O que você faz com o resultado é julgamento. Essa distinção está desaparecendo nos times de produto — e ninguém está contando. Esta palestra mostra o que separa PMs que performam com IA dos que estão sendo engolidos por ela. Spoiler: não é a ferramenta. É onde eles ainda confiam no próprio julgamento."
+     },
+     {
+      "v": "Pedro Morita"
+     },
+     {
+      "v": "/2026/assets/images/speakers/2026/pedro-morita.png"
+     },
+     {
+      "v": "Head Product Growth"
+     },
+     {
+      "v": "https://www.linkedin.com/in/pedromorita/"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     null
+    ]
+   },
+   {
+    "c": [
+     {
+      "v": 13
+     },
+     {
+      "v": "14:50"
+     },
+     {
+      "v": "identificacao-1450-1"
+     },
+     {
+      "v": "Sala - Brasil"
+     },
+     {
+      "v": "Second Brain: a ferramenta ideal de gestão de conhecimento para Scrum Masters e Agile Coaches"
+     },
+     {
+      "v": "FA"
+     },
+     {
+      "v": "Palestra 30"
+     },
+     {
+      "v": "ScrumMasters e Agile Coaches acumulam aprendizado valioso a cada time, mas raramente o registram de forma estruturada. Nesta palestra interativa, mostro o que é um Second Brain, como construí-lo na prática e o passo a passo para transformar sua experiência dispersa em um sistema vivo de aprendizado contínuo."
+     },
+     {
+      "v": "Marcos Garrido"
+     },
+     {
+      "v": "/2026/assets/images/speakers/2026/marcos-garrido.jpg"
+     },
+     {
+      "v": "Founder"
+     },
+     {
+      "v": "https://www.linkedin.com/in/mgarridobr/"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     null
+    ]
+   },
+   {
+    "c": [
+     {
+      "v": 13
+     },
+     {
+      "v": "14:50"
+     },
+     {
+      "v": "identificacao-1450-2"
+     },
+     {
+      "v": "Sala - Tríplice Fronteira"
+     },
+     {
+      "v": "Meu Backlog Era Sobreviver: o que o câncer me ensinou sobre Agilidade"
+     },
+     {
+      "v": "RA"
+     },
+     {
+      "v": "Palestra 30"
+     },
+     {
+      "v": "Uma história real sobre como os princípios da Agilidade foram além do trabalho e se tornaram fundamentais para enfrentar o câncer de mama com adaptação, resiliência, propósito e aprendizado contínuo."
+     },
+     {
+      "v": "Analice Suehtt"
+     },
+     {
+      "v": "/2026/assets/images/speakers/2026/analice-ferreira-suehtt-nogueira.jpg"
+     },
+     {
+      "v": "Especialista em Agilidade"
+     },
+     {
+      "v": "https://www.linkedin.com/in/analice-suehtt-6060b415/"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     null
+    ]
+   },
+   {
+    "c": [
+     {
+      "v": 13
+     },
+     {
+      "v": "15:30"
+     },
+     {
+      "v": "identificacao-1530-1"
+     },
+     {
+      "v": "Sala - Brasil"
+     },
+     {
+      "v": "Hackathon Kaizen: como transformamos Agile Masters sem background técnico em construtores de agentes de IA em 2 dias"
+     },
+     {
+      "v": "RA"
+     },
+     {
+      "v": "Palestra 30"
+     },
+     {
+      "v": "Como evoluir a cultura de melhoria continua, evoluir para agentes de IA e manter o pé nas raizes das agilidade e kaizen.\n30 pessoas sem background técnico construíram agentes de IA multiagente em 2 dias. \nO que aconteceu quando aplicamos na vida real, cultura, experimentação, aceitação das falhas.\nAI aplicada no dia a dia para Agile Masters e Agile Coachs e o que isso ensina sobre avaliar output de IA."
+     },
+     {
+      "v": "Rafael Machado"
+     },
+     {
+      "v": "/2026/assets/images/speakers/2026/rafael-machado.jpg"
+     },
+     {
+      "v": "Coordenador de Agilidade"
+     },
+     {
+      "v": "https://www.linkedin.com/in/rafael-machado11/"
+     },
+     {
+      "v": "Andre Molero"
+     },
+     {
+      "v": "/2026/assets/images/speakers/2026/andre-molero.jpg"
+     },
+     {
+      "v": "Agile"
+     },
+     {
+      "v": "https://www.linkedin.com/in/andremolero/"
+     },
+     null
+    ]
+   },
+   {
+    "c": [
+     {
+      "v": 13
+     },
+     {
+      "v": "15:30"
+     },
+     {
+      "v": "identificacao-1530-2"
+     },
+     {
+      "v": "Sala - Tríplice Fronteira"
+     },
+     {
+      "v": "Estamos desenvolvendo pessoas ou apenas acelerando entregas? O paradoxo da IA na construção da Vida 3.0"
+     },
+     {
+      "v": "FA"
+     },
+     {
+      "v": "Palestra 30"
+     },
+     {
+      "v": "A IA está mudando muito mais do que nossas ferramentas. Está mudando a forma como aprendemos, decidimos e lideramos.\n\nInspirada no livro Vida 3.0, esta palestra propõe uma reflexão sobre um dos maiores desafios da atualidade: como continuar desenvolvendo pessoas quando a Inteligência Artificial já executa parte das tarefas que antes eram responsáveis por formar profissionais.\n\nSem hype, sem promessas milagrosas e baseada em experiências reais, a sessão convida líderes, agilistas e profissionais de tecnologia a discutirem uma pergunta que ainda não tem resposta: quem estamos nos tornando na era da IA?"
+     },
+     {
+      "v": "Ana Carolina Freitas"
+     },
+     {
+      "v": "/2026/assets/images/speakers/2026/ana-carolina-freitas.jpg"
+     },
+     {
+      "v": "Engineering & Product Manager"
+     },
+     {
+      "v": "https://www.linkedin.com/in/carolmartinsfreitas/"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     null
+    ]
+   },
+   {
+    "c": [
+     {
+      "v": 13
+     },
+     {
+      "v": "16:00"
+     },
+     {
+      "v": "identificacao-1600-1"
+     },
+     {
+      "v": "Sala - Brasil"
+     },
+     {
+      "v": "Painel Executivo: Tech & IA Future-Agility"
+     },
+     {
+      "v": "Patrocinador"
+     },
+     {
+      "v": "Palestra 30"
+     },
+     null,
+     {
+      "v": "Fernanda Vieira"
+     },
+     null,
+     {
+      "v": "Diretora de Engenharia"
+     },
+     null,
+     {
+      "v": "Rafael Cáceres"
+     },
+     null,
+     {
+      "v": "CEO & Consultor"
+     },
+     null,
+     null
+    ]
+   },
+   {
+    "c": [
+     {
+      "v": 13
+     },
+     {
+      "v": "16:00"
+     },
+     {
+      "v": "identificacao-1600-2"
+     },
+     {
+      "v": "Sala - Tríplice Fronteira"
+     },
+     {
+      "v": "Antes da solução: uma abordagem estruturada para diagnosticar times de tecnologia"
+     },
+     {
+      "v": "LEGM"
+     },
+     {
+      "v": "Palestra 30"
+     },
+     {
+      "v": "Você trataria um paciente sem fazer um diagnóstico? Então por que fazemos isso com nossos times? Nesta palestra, você conhecerá um método estruturado para investigar problemas organizacionais, identificar suas causas e construir planos de ação mais assertivos. Menos achismo, mais evidências para transformar a forma como você conduz melhorias em equipes de tecnologia."
+     },
+     {
+      "v": "Ana Mano"
+     },
+     {
+      "v": "/2026/assets/images/speakers/2026/ana-mano.jpg"
+     },
+     {
+      "v": "Agile Coach"
+     },
+     {
+      "v": "https://www.linkedin.com/in/anabeatrizmano/"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     {
+      "v": "-"
+     },
+     null
+    ]
+   },
+   {
+    "c": [
+     {
+      "v": 13
+     },
+     {
+      "v": "16:30"
+     },
+     {
+      "v": "identificacao-1630"
+     },
+     null,
+     {
+      "v": "Encerramento"
+     },
+     null,
+     {
+      "v": "Encerramento"
+     },
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   {
+    "c": [
+     {
+      "v": 13
+     },
+     {
+      "v": "17:00"
+     },
+     {
+      "v": "identificacao-1700"
+     },
+     null,
+     {
+      "v": "Coffee final"
+     },
+     null,
+     {
+      "v": "Intervalo"
+     },
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   }
+  ],
+  "parsedNumHeaders": 1
+ }
+}
