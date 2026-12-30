@@ -1,0 +1,1021 @@
+/*
+Theme Name: Agile Brazil 2012
+Theme URI: /2012
+Description: Agile Brazil
+Author: Jeff Albuquerque
+Author URI: http://www.webgoal.com.br
+*/
+
+body {
+	background: url('/2013/wp-content/uploads/2013/02/bkg-light-pattern.png');
+
+/*another option a bit more dark
+background: #f4f4f4 url('http://13acbecfeb58de0d0dcc-b64332149e9cd2028a07c8f0fee57f8d.r41.cf2.rackcdn.com/static/images/furley_bg.png') repeat top left; */
+
+}
+
+/* cursos virada */
+.course-deal-box {
+background-color: #fff;
+padding: 20px 20px 0px 20px;
+border: 1px solid #d7d7d7;
+height: 240px
+}
+
+.course-deal-box li {
+	line-height: 25px;
+}
+
+.course-deal-box h3 {
+	margin-top: -20px;
+	margin-bottom: 20px;
+}
+
+.course-deal-box i.icon-tag {
+	float: right;
+	font-size: 40px;
+}
+
+.course-deal-box i.icon-calendar {
+	float: right;
+	font-size: 40px;
+}
+
+.course-deal-box p.buy-now { 
+	text-align: center;
+}
+
+/* home icons */
+.idea-icon{
+	background: url('/2013/wp-content/uploads/2013/02/idea-icon.png') center no-repeat;
+	display: inline-block;
+	height: 165px;
+	width: 165px;
+}
+
+.calendar-icon{
+	background: url('/2013/wp-content/uploads/2013/03/calendar.png') center no-repeat;
+	display: inline-block;
+	height: 162px;
+	width: 161px;
+}
+
+
+.creative-icon{
+	background: url('/2013/wp-content/uploads/2013/02/creative-icon.png') center no-repeat;
+	display: inline-block;
+	height: 165px;
+	width: 165px;
+}
+
+
+.group-icon{
+	background: url('/2013/wp-content/uploads/2013/02/group-icon.png') center no-repeat;
+	display: inline-block;
+	height: 165px;
+	width: 165px;
+}
+
+.virada-icon{
+	background: url('/2013/wp-content/uploads/2013/05/virada-icon.png') center no-repeat;
+	display: inline-block;
+	height: 165px;
+	width: 165px;
+}
+
+.programa-icon{
+	background: url('/2013/wp-content/uploads/2013/05/programa-img.png') center no-repeat;
+	display: inline-block;
+	height: 165px;
+	width: 165px;
+}
+
+
+.link {
+	color: #FFF !important;
+	text-decoration: none !important;
+}
+/* carrousel palestrantes */
+#speakers-carrousel div.carousel-inner {
+  margin-top: 20px;
+  //padding: 10px 80px;
+  //width: 550px;
+}
+
+#speakers-carrousel div.item {
+   height: 340px;
+   width: 570px;
+   padding: 10px 80px;
+}
+#speakers-carrousel div.photo {
+  float: left;
+}
+#speakers-carrousel div.resume {
+  float: left;
+  width: 280px;
+  margin-left: 20px;
+}
+
+/* new menu */
+div.container.header {
+	width: 1000px;
+}
+.main-menu{
+	margin-top: 54px;
+	width: 690px;
+}
+.main-menu ul.nav.actions {
+	border-left: 1px solid #ddd;
+	margin-left: 10px;
+	padding-left: 10px;
+	float: right;
+	margin-top: 9px;
+}
+.main-menu ul.nav.actions li {
+	line-height: 18px;
+	position: relative;
+	float: right;
+}
+.main-menu ul.nav.actions li a {
+	display: block;
+	border: 2px solid #ddd;
+	padding: 7px 16px 7px;
+	border-radius: 4px;
+	font-size: 12px;
+	line-height: 1;
+	margin-left: 20px;
+	//font-weight: bold;
+	color: white;
+	background-color: #7cbb48;
+	text-transform: uppercase;
+	text-shadow: 0;
+}
+
+.main-menu ul.nav.actions li a:hover, .main-menu ul.nav.actions li a.active {
+	text-decoration: none;
+	background-color: #7cbb48;
+	color: white !important;
+}
+
+.main-menu ul.nav {
+	margin-left: 0;
+	margin-bottom: 18px;
+	list-style: none;
+}
+.main-menu ul.nav li {
+	line-height: 18px;
+	position: relative;
+	float: right;
+}
+.main-menu ul.nav li a {
+	text-shadow: none;
+	padding: 13px 12px;
+	font-size: 16px;
+	color: #666;
+	display: block;
+}
+
+.main-menu ul.nav.menu li.active a {
+	font-weight: bold;
+	//color: black;
+}
+
+/* end new menu */
+
+/* destination photo set */
+div.photo-set div.photo {
+	margin: 0px 13px 0px 0px;
+	float: left;
+}
+
+
+/* Sponsors box */
+
+.sponsors-box {
+	background-color: #fff;
+	//border-radius: 10px;
+	box-shadow: 0px 1px 1px #d7d7d7;
+	border: 1px solid #e5e5e5;
+}
+
+.sponsor-list { 
+	list-style: none;
+	display: inline-block;
+}
+
+ul.sponsor-list li {
+	float: left;
+	margin-right: 30px;
+	line-height: 130px;
+}
+
+ul.sponsor-list li a img {
+	width: 160px;
+	margin-top:15px;
+}
+
+ul.title-sponsor li a img {
+	width: 275px;
+}
+
+ul.diamond-sponsors li a img {
+	width: 180px;
+}
+
+ul.gold-sponsors li a img {
+	width: 135px;
+}
+
+ul.silver-sponsors li a img {
+	height: 70px;
+	width: auto;
+}
+
+ul.bronze-sponsors li a img {
+	height: 42px;
+	width: auto;
+}
+
+ul.community-sponsors li a img {
+	width: 100px;
+}
+
+/* Program page */
+p.summary {
+	text-align: justify;
+}
+p.track-summary {
+	text-align: justify;
+	margin-bottom: 10px;
+}
+
+p.keywords { 
+	margin: 0 30px 30px 15px;
+	font-size: 13px;
+}
+
+.important-notice {
+background-color: #fff;
+padding: 0 10px 10px 10px;
+border-radius: 10px;
+border: 1px solid #d7d7d7;
+}
+
+/* Twitter widget pro */
+.widget_twitter div {
+    padding:0;
+}
+
+.widget_twitter ul li {
+    margin-bottom:5px;
+}
+
+.widget_twitter .follow-button,
+.widget_twitter .xavisys-link {
+    margin:0 10px 10px 25px;
+}
+
+.widget_twitter .entry-meta {
+    display:block;
+    font-size:80%;
+}
+
+.widget_twitter .intent-meta a {
+    background: url('/2013/wp-content/uploads/2013/06/everything-spritev2.png'); /** from Twitter ressources */
+    display: inline-block;
+    height: 16px;
+    text-indent: -9999px;
+    width: 16px;
+}
+.widget_twitter .intent-meta a.in-reply-to {
+    background-position: 0 center;
+}
+.widget_twitter .intent-meta a:hover.in-reply-to {
+    background-position: -16px center;
+}
+.widget_twitter .intent-meta a.favorite {
+    background-position: -32px center;
+}
+.widget_twitter .intent-meta a:hover.favorite {
+    background-position: -48px center;
+}
+.widget_twitter .intent-meta a.retweet {
+    background-position: -80px center;
+}
+.widget_twitter .intent-meta a:hover.retweet {
+    background-position: -96px center;
+}
+
+
+/* PLUGIN MODIFICATIONS - Twitter widget */
+#sidebar-social-widget div.widget {
+	margin-top: 80px;
+}
+div.widget div#twtr-widget-1.twtr-widget .twtr-doc {
+	//box-shadow: rgba(0,0,0,0.07) 1px 1px 0 1px;
+	box-shadow: 0px 1px 1px #d7d7d7;
+	border-radius: 0;
+}
+div.widget div#twtr-widget-1.twtr-widget .twtr-doc .twtr-bd{
+	padding: 0;
+}
+
+div.widget div#twtr-widget-1.twtr-widget .twtr-doc .twtr-bd .twtr-timeline {
+	border-radius: 0;
+	border: 1px solid #eeeeee;
+}
+
+
+.hero-unit-home, .hero-unit-pages{
+	margin:15px 0;
+	border-top:#4699d6 solid 4px;
+	border-bottom:#4699d6 solid 4px;
+}
+
+.hero-unit-home{
+	background:#000 url("/2013/wp-content/uploads/2012/12/alvorada.png") no-repeat scroll center 68%;
+	background-size: 1350px auto;
+	height:300px;
+	text-align: right;
+}
+
+.hero-unit-home h2{
+	color:#FFF;
+	font-size:52px;
+	font-weight:500;
+	margin: 70px 0 0 535px;
+	line-height:52px;
+	letter-spacing:-3px;	
+}
+
+.hero-unit-home h2 span{
+	font-size:82px;
+}
+
+.hero-unit-pages{
+	background:#221b0f url('/2013/wp-content/uploads/2013/02/bsb-bkg.jpg') no-repeat center 52%;
+	background-size: cover;
+	height: 250px;
+}
+
+.hero-unit-pages.summit{
+	background:#221b0f url('/2012/wp-content/uploads/2012/07/summit_01.png') no-repeat top;
+	border-top: #CCC solid 4px;
+	border-bottom: #CCC solid 4px;
+}
+
+.hero-unit-pages h2{
+	color:#FFF;
+	font-size:45px;
+	line-height:150px;
+	text-shadow: 2px 2px black;
+	margin:0;
+	color: #FFF;
+}
+
+
+/** speaker slider **/
+div#wp_50_photo {
+	height: 380px;
+}
+#wp_50_photo div.post {
+	background-color: #fff;
+	border: 1px solid #e5e5e5;
+	padding: 10px;
+	height: 300px;
+}
+
+#wp_50_photo div.post ul.speaker-info {
+	list-style: none;
+}
+
+#wp_50_photo div.post ul.speaker-info li a {
+	font-size: 20px;
+}
+
+#wp_50_photo div.post ul.speaker-info li em {
+	margin-top: 5px;
+}
+
+#wp_50_photo div.post ul.speaker-info li p {
+	margin-top: 10px;
+	font-size: 13px;
+}
+
+div.important-notice-home {
+	margin-top: 60px;
+	background-color: #fff;
+	padding: 0 15px 10px 10px;
+	border: 1px solid #d7d7d7;
+	min-height: 200px;
+}
+div.important-notice-home h2{
+	font-size: 17px;
+	margin: 10px;
+}
+div.important-notice-home ul {
+	margin: 0 0 9px 15px;
+}
+
+div.important-notice-home ul li{
+	//line-height: 20px;
+	margin-top: 15px;
+	list-style: none;
+}
+
+/*****  old version style ***********/
+h2{
+	margin:15px 0;
+	clear:both;
+}
+
+h2.destaque-home{
+	margin:0;
+	font-size:1.5em;
+}
+
+p{
+	/*overflow: hidden;*/
+	font-size: 1.1em;
+	line-height: 1.5em;
+	margin-bottom: 1.5em;
+}
+.header{
+	padding: 0.5em 0 0;
+}
+
+a#logo{
+	background: url('/2013/wp-content/uploads/2013/02/logo-2013.png') no-repeat;
+	width:296px;
+	height:110px;
+	display: block;
+	text-indent:-900000px;
+	float:left;
+}
+
+
+/*
+//old menu css
+.nav-pills{
+	float:right;
+	margin-top:45px;
+}
+
+.nav > li > a:hover, .nav li.current_page_item a{
+	text-decoration: none;
+	background-color: #4699d6;
+	color:#FFF;
+}
+
+.nav-tabs > li > a, .nav-pills > li > a {
+	padding:6px;
+}
+*/
+
+#twitter_div ul{
+	margin:0;
+	padding:0;
+	list-style:none;
+}
+
+#twitter_div span{
+	display: block;
+	font-size:14px;
+}
+
+footer{
+	background-color:#EEE;
+}
+
+footer p{
+	height:20px;
+	line-height:20px;
+}
+
+.destaque-imagem{
+	width:300px; 
+	height:100px;
+	border-bottom:solid 6px #5BB75B;
+	margin-bottom:0.8em;
+}
+
+.destaques .btn-success{
+	margin-top:20px;
+}
+
+/* CSS conteúdo dinâminco */
+
+img.size-auto,
+img.size-full,
+img.size-large,
+img.size-medium,
+.attachment img {
+	max-width: 100%; /* When images are too wide for containing element, force them to fit. */
+	height: auto; /* Override height to match resized width for correct aspect ratio. */
+}
+.alignleft,
+img.alignleft {
+	display: inline;
+	float: left;
+	margin-right: 24px;
+	margin-top: 4px;
+}
+.alignright,
+img.alignright {
+	display: inline;
+	float: right;
+	margin-left: 24px;
+	margin-top: 4px;
+}
+.aligncenter,
+img.aligncenter {
+	clear: both;
+	display: block;
+	margin-left: auto;
+	margin-right: auto;
+}
+img.alignleft,
+img.alignright,
+img.aligncenter {
+	margin-bottom: 12px;
+}
+
+
+.nao-existe{
+	background:url('images/404.jpg') no-repeat 50% 50%;
+	width:100%;
+	height:580px;
+	text-indent:-90000px;
+}
+
+ul.qtrans_language_chooser{
+	float:right;
+	padding: 0;
+	margin: 0;
+	list-style:none;
+}
+
+ul.qtrans_language_chooser li{
+	float:left;
+}
+
+ul.qtrans_language_chooser a{
+	text-indent:-90000px;
+	display: block;
+	width:18px;
+	height:12px;
+	margin:0 5px;
+}
+
+ul.qtrans_language_chooser li.lang-pt a{
+	background:url('/2012/wp-content/plugins/qtranslate/flags/br.png') no-repeat;
+}
+
+ul.qtrans_language_chooser li.lang-en a{
+	background:url('/2012/wp-content/plugins/qtranslate/flags/gb.png') no-repeat;
+}
+
+#organizacao h3{
+	margin-bottom: 0.5em;
+	margin-top: 2em;
+}
+
+#gradecompleta{
+	width:100%;
+	border: 1px solid #E7E7E7;
+	margin: 0 -1px 24px 0;
+	text-align: left;
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+
+#gradecompleta tr th, #gradecompleta thead th{
+	color: #888;
+	font-size: 12px;
+	font-weight: bold;
+	line-height: 18px;
+	padding: 1.2em;
+	text-align:center;
+	width:3em;
+}
+
+#gradecompleta tr td{
+	font-size:0.9em;
+	text-align:center;
+	border-top: 1px solid #E7E7E7;
+	padding: 1.2em;
+}
+
+#infolocal{
+	width:100%;
+	border: 1px solid #E7E7E7;
+	margin: 0 -1px 24px 0;
+	text-align: left;
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+
+#infolocal tr th, #gradecompleta thead th{
+	color: #888;
+	font-size: 12px;
+	font-weight: bold;
+	line-height: 18px;
+	padding: 1.2em;
+	text-align:center;
+	width:3em;
+}
+
+#infolocal tr td{
+	font-size:0.9em;
+	text-align:center;
+	border-top: 1px solid #E7E7E7;
+	padding: 1.2em;
+}
+
+a.pat{
+	display:block;
+	float:left;
+	text-align:center;
+	vertical-align: middle;
+	line-height: 110px;
+}
+
+a.diamond{
+	width:470px;
+	height:110px;
+}
+
+a.gold{
+	width:313px;
+	height:110px;
+}
+
+a.silver{
+	width:235px;
+	height:110px;
+}
+
+a.bronze{
+	width:188px;
+	height:110px;
+}
+
+a.community{
+	width:156px;
+	height:110px;
+}
+
+#pat_home a{
+	display: block;
+	float: left;
+	margin-right: 1em;
+	text-align: center;
+	width: 14em;
+	height: 8em;
+	line-height: 8em;
+}
+
+#pat_home a img{
+	width:70%;
+}
+
+#viradaagil{
+	background-color: #fff;
+	border: 1px solid #CCC;
+	margin-bottom:2em;
+	width:100%;
+}
+
+#viradaagil tr th{
+	color:#666;
+	text-align:left;
+	padding:1em;
+}
+
+#viradaagil tr td{
+	padding:1em;
+	text-align:left;
+}
+
+hr{
+	clear:both;
+}
+
+.button_registration {
+   border: 1px solid #0a3c59;
+   background: #9e0008;
+   background: -webkit-gradient(linear, left top, left bottom, from(#fa0000), to(#9e0008));
+   background: -webkit-linear-gradient(top, #fa0000, #9e0008);
+   background: -moz-linear-gradient(top, #fa0000, #9e0008);
+   background: -ms-linear-gradient(top, #fa0000, #9e0008);
+   background: -o-linear-gradient(top, #fa0000, #9e0008);
+   background-image: -ms-linear-gradient(top, #fa0000 0%, #9e0008 100%);
+   padding: 16px 32px;
+   -webkit-border-radius: 9px;
+   -moz-border-radius: 9px;
+   border-radius: 9px;
+   -webkit-box-shadow: rgba(255,255,255,0.4) 0 1px 0, inset rgba(255,255,255,0.4) 0 1px 0;
+   -moz-box-shadow: rgba(255,255,255,0.4) 0 1px 0, inset rgba(255,255,255,0.4) 0 1px 0;
+   box-shadow: rgba(255,255,255,0.4) 0 1px 0, inset rgba(255,255,255,0.4) 0 1px 0;
+   text-shadow: #ff0000 0 1px 0;
+   color: #ffffff;
+   font-size: 20px;
+   font-family: helvetica, serif;
+   text-decoration: none;
+   vertical-align: middle;
+   }
+.button_registration:hover {
+   border: 1px solid #0a3c59;
+   text-shadow: #1e4158 0 1px 0;
+   background: #3e779d;
+   background: -webkit-gradient(linear, left top, left bottom, from(#65a9d7), to(#3e779d));
+   background: -webkit-linear-gradient(top, #65a9d7, #3e779d);
+   background: -moz-linear-gradient(top, #65a9d7, #3e779d);
+   background: -ms-linear-gradient(top, #65a9d7, #3e779d);
+   background: -o-linear-gradient(top, #65a9d7, #3e779d);
+   background-image: -ms-linear-gradient(top, #65a9d7 0%, #3e779d 100%);
+   color: #fff;
+   text-decoration: none;
+   }
+.button_registration:active {
+   text-shadow: #1e4158 0 1px 0;
+   border: 1px solid #0a3c59;
+   background: #65a9d7;
+   background: -webkit-gradient(linear, left top, left bottom, from(#3e779d), to(#3e779d));
+   background: -webkit-linear-gradient(top, #3e779d, #65a9d7);
+   background: -moz-linear-gradient(top, #3e779d, #65a9d7);
+   background: -ms-linear-gradient(top, #3e779d, #65a9d7);
+   background: -o-linear-gradient(top, #3e779d, #65a9d7);
+   background-image: -ms-linear-gradient(top, #3e779d 0%, #65a9d7 100%);
+   text-decoration: none;
+   color: #fff;
+   }
+
+ul.comite-programa{
+	list-style-type:none;
+	margin-top:0.5em;
+	margin-bottom:0.5em;
+}
+
+ul.comite-programa li{
+	padding: 2px;
+	display:inline;
+	float:left;
+	width: 30%
+}
+
+/*
+	Coin Slider jQuery plugin CSS styles
+	http://workshop.rs/projects/coin-slider
+*/
+
+
+.coin-slider { overflow: hidden; zoom: 1; position: relative; }
+.coin-slider a{ text-decoration: none; outline: none; border: none; }
+
+.cs-buttons { font-size: 0px; padding: 10px; float: left; }
+.cs-buttons a { margin-left: 5px; height: 10px; width: 10px; float: left; border: 1px solid #B8C4CF; color: #B8C4CF; text-indent: -1000px; }
+.cs-active { background-color: #B8C4CF; color: #FFFFFF; }
+
+.cs-title {
+	width: 280px;
+	padding: 6px 10px;
+	background-color: #4699D6;
+	color: #FFFFFF;
+	font-weight: 500;
+	font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+	text-shadow: 1px 1px 0 #398CC9;
+	letter-spacing: 1px;
+}
+
+.cs-prev, 
+.cs-next { background-color: #000000; color: #FFFFFF; padding: 0px 10px; }
+
+
+/* Grade de sessoes */
+
+h3.programacao{
+	margin:1em 0;
+}
+
+table.programacao{
+	border:1px solid #CCC;
+	width:940px;
+	font-family:helvetica;
+	background-color:#FFF;
+	line-height: 15px;
+}
+
+table.programacao th{
+	background-color:#FFF;
+	font-size:0.9em;
+	text-transform:uppercase;
+	border-top: 1px solid #DDD;
+}
+
+table.programacao tr.header th{
+	height:25px;
+	border-top:none;
+	border-left:1px solid #DDD;
+	color:#888;
+}
+
+th.horario{
+	height:57px;
+	width:65px;
+	color: #888;
+}
+
+tr.keynote th.horario,tr.almoco th.horario,tr.coffee th.horario,tr.abertura th.horario,tr.encerramento th.horario{
+	height:30px;
+}
+
+tr.abertura td,tr.encerramento td{
+	text-align:center;
+	font-weight:bold;
+	font-size:1em;
+	background-color:#5BB75B;
+	color:#FFF;
+}
+
+tr.keynote td{
+	text-align:center;
+	font-weight:bold;
+	text-transform: uppercase;
+	font-size:1em;
+	background-color:#4699D6;
+	color:#FFF;
+}
+
+tr.almoco td, tr.coffee td{
+	text-align:center;
+	font-size:1em;
+	background-color:#DDD;
+}
+
+table.sessao{
+	border:1px solid #CCC;
+	background-color:#FFF;
+	width:169px;
+	height:115px;
+}
+
+table.sessao.lightningtalk{
+	height:55px;
+}
+
+table.sessao th{
+	font-size:0.7em;
+	font-weight:normal;
+	text-transform: uppercase;
+	height:12px;
+}
+
+table.sessao th.tipo{	
+}
+
+table.sessao th.tipo{
+	background-color:#EEE;
+}
+
+table.sessao th.nivel.iniciante{
+	background-color:#FFF68F;	
+}
+
+table.sessao th.nivel.praticante{
+	background-color:#87CEFA;	
+}
+
+table.sessao th.nivel.experiente{
+	background-color:#54FF9F;	
+}
+
+table.sessao th.trilha{
+	font-size:0.8em;
+	color:#FFF;
+	background-color:#555;
+	text-transform: none;
+}
+
+table.sessao th.convidado{
+	font-size:0.8em;
+	color:#FFF;
+	background-color:#FF8C69;
+	border:1px solid #FF8C69;
+	text-transform: none;
+}
+
+table.sessao td.titulo{
+	font-size:0.8em;
+	font-weight:bold;
+	text-align:center;	
+}
+
+table.sessao.workshop tr td.titulo{
+	height:127px;
+}
+
+table.sessao.workshop tr td.autores{
+	height:35px;
+}
+
+table.sessao td.autores{
+	font-size:0.8em;
+	text-align:center;	
+}
+
+table.sessao td.limite{
+	font-size:0.8em;
+	text-align:center;	
+	height:30px;
+}
+
+/* Executive Summit */
+#agenda-summit{
+	border: 1px solid #CCC;
+	margin:2em 0;
+	width:100%;
+}
+
+#agenda-summit tr th{
+	color:#666;
+	text-align:left;
+	padding:1em;
+}
+
+#agenda-summit tr td{
+	padding:1em;
+	text-align:left;
+}			
+
+#fotos2011container { width:960px;}
+#.fotos2011{
+	display:block;
+	float:left;
+	text-align:center;
+	vertical-align: middle;
+	line-height: 110px;
+        height:306px;
+}
+.fotos2011 img { height:280px;  }
+.fotos2011 p { text-align:left; font-family:Verdana,sans-serif; font-size:16px; font-weight:bold;  color:#000000; margin-top:1px; }
+#.fotos2012{
+	display:block;
+	float:left;
+	text-align:center;
+	vertical-align: middle;
+	line-height: 110px;
+        height:476px;
+}
+.fotos2012 img { height:450px;  }
+.fotos2012 p { text-align:left; font-family:Verdana,sans-serif; font-size:16px; font-weight:bold;  color:#000000; margin-top:1px; }
+
+img.w420{
+	width:440px;
+}
+
+img.w660{
+	width:660px;
+}
+img.w600{
+	width:600px;
+}
+
+/* POLAROID */
+#polaroidcontainer { width:960px; height:600px; }
+
+.polaroid { height:306px; position:absolute; color:#000000}
+.polaroid img { height:280px;  }
+.polaroid p { text-align:center; font-family:Verdana,sans-serif; font-size:16px; font-weight:bold;  color:#000000; margin-top:1px; }
+
+.palestrantes li {
+	padding: 12px;
+}
+.palestrantes img {
+	display: inline-block;
+	vertical-align: top;
+}
+.palestrantes figure {
+	margin: 0;
+}
+.palestrantes figcaption {
+	width: 250px;
+	display: inline-block;
+	vertical-align: top;
+	margin-left: 10px;
+}
+.palestrantes hgroup {
+	margin-bottom: 1em;
+}
+.caroufredsel_wrapper {
+	border: 1px solid #e5e5e5;
+	padding: 10px;
+	background-color: white;
+}
+
+/* print format */
+@media print {
+	.hero-unit-pages, .botaoInscricao, header, footer {
+		display: none;
+	}
+}
