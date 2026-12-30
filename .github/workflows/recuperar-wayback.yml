@@ -38,7 +38,7 @@ jobs:
       TUDO: ${{ inputs.tudo }}
     steps:
       - name: Baixar o repositório
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Conferir o ano
         run: |
