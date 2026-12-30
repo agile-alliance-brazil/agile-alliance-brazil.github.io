@@ -71,7 +71,8 @@ def listar_capturas(ano, desde, ate):
             "to": ate,
         }
     )
-    bruto = buscar(f"{BASE}/cdx/search/cdx?{consulta}")
+    # sem o índice não há o que baixar: insiste por mais tempo antes de desistir
+    bruto = buscar(f"{BASE}/cdx/search/cdx?{consulta}", tentativas=8)
     if bruto is None:
         sys.exit("Não consegui consultar o índice do Wayback Machine.")
     linhas = json.loads(bruto.decode("utf-8") or "[]")
