@@ -24,7 +24,7 @@ Cada push na `main` publica o site.
 ## Edições anteriores
 
 A home lista as edições de 2010 a 2026. De 2015 a 2026 o conteúdo veio do servidor de
-origem; 2016 estava vazia lá e foi recuperada do Wayback Machine, assim como 2010, 2011 e
+origem; 2016 estava vazia lá e foi recuperada do Wayback Machine, assim como 2010, 2011, 2012 e
 páginas que faltavam em 2017 e 2018. Edição cujo site não foi possível recuperar
 aparece na home sem link, com o selo "Site indisponível". Não há meio-termo: o
 card só ganha link quando o site abre com o visual original. De 2014 vieram as
