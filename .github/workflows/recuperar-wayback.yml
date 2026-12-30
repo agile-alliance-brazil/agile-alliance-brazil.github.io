@@ -116,6 +116,10 @@ jobs:
       - name: Abrir links externos em nova aba
         run: python3 .github/scripts/links_externos.py "$ANO"
 
+      # Cada página ganha a linha que mostra o cartão "Ver todas as edições"
+      - name: Pôr o cartão de volta ao site principal
+        run: python3 .github/scripts/cartao_edicoes.py "$ANO"
+
       - name: Enviar para o branch de revisão
         run: |
           if [[ -z "$(git status --porcelain -- "$ANO")" ]]; then

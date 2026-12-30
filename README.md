@@ -48,6 +48,13 @@ Links para outros sites abrem sempre em nova aba. Depois de acrescentar uma edi�
 `python3 .github/scripts/links_externos.py <ano>`, que põe o `target="_blank"` onde
 faltar. Na recuperação pelo Wayback Machine isso já é feito pelo workflow.
 
+Toda página de edição mostra, no canto inferior esquerdo, um cartão com o logo, o ano e
+o link "Ver todas as edições", que leva de volta ao site principal. O cartão é desenhado
+por `assets/js/cartao-edicoes.js`: para mudar texto, cor ou posição, edite só esse
+arquivo. Cada página o carrega com uma linha, posta por
+`python3 .github/scripts/cartao_edicoes.py <ano>`; rode depois de acrescentar uma edição
+(o workflow do Wayback já faz isso).
+
 Para acrescentar uma edição:
 
 1. Copie o site gerado para a pasta `/<ano>/`, sem o `.htaccess`: o Pages não lê esse
@@ -91,7 +98,8 @@ inteira e partes de 2017 e 2018 voltaram:
    Se o site era em PHP, as páginas viram `.html` e o endereço antigo passa a
    redirecionar (`.github/scripts/ajustar_php.py`), porque o Pages entrega `.php`
    como download. Por fim, os links para outros sites passam a abrir em nova aba
-   (`.github/scripts/links_externos.py`).
+   (`.github/scripts/links_externos.py`) e as páginas ganham o cartão "Ver todas as
+   edições" (`.github/scripts/cartao_edicoes.py`).
 4. O resultado vai para o branch `wayback/<ano>`, com um resumo do que veio. Nada vai
    para a `main` nem ao ar sem revisão.
 
