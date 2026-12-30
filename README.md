@@ -26,7 +26,9 @@ Cada push na `main` publica o site.
 A home lista as edições de 2010 a 2026. De 2015 a 2026 o conteúdo veio do servidor de
 origem; 2016 estava vazia lá e foi recuperada do Wayback Machine, assim como 2011 e
 páginas que faltavam em 2017 e 2018. Edição cujo site não foi possível recuperar
-aparece na home sem link, com o selo "Site indisponível".
+aparece na home sem link, com o selo "Site indisponível". Edição da qual só veio
+parte (2010: o texto das páginas, sem estilo nem imagens) tem link e o selo
+"Recuperado em parte".
 
 Cada edição mora em `/<ano>/`, o mesmo endereço que sempre teve em
 `agilebrazil.com/<ano>/`. O conteúdo da pasta é o HTML já gerado, copiado do
