@@ -27,6 +27,7 @@ import urllib.request
 BASE = os.environ.get("WAYBACK_BASE", "https://web.archive.org").rstrip("/")
 PAUSA = float(os.environ.get("WAYBACK_PAUSA", "0.7"))        # segundos entre downloads
 MAX_ARQUIVOS = int(os.environ.get("WAYBACK_MAX", "4000"))
+TEMPO_MIN = float(os.environ.get("WAYBACK_TEMPO_MIN", "0"))  # minutos de download; 0 = sem limite
 AGENTE = "agilebrazil-recuperacao/1.0 (+https://github.com/agile-alliance-brazil/agile-alliance-brazil.github.io)"
 
 # Endereços que não são conteúdo do site: feeds, API e telas do WordPress, comentários
@@ -123,6 +124,21 @@ def escolher(ano, capturas):
     return {rel: c for rel, (_, c) in melhor.items()}
 
 
+def prioridade(rel):
+    """Ordem de download: estilo e scripts, depois páginas, depois imagens, depois o resto.
+
+    Se o tempo acabar no meio, o que já veio abre com o visual do site.
+    """
+    ext = os.path.splitext(rel)[1].lower()
+    if ext in (".css", ".js"):
+        return 0
+    if ext in (".html", ".htm", ".php"):
+        return 1
+    if ext in (".png", ".jpg", ".jpeg", ".gif", ".svg", ".ico", ".webp"):
+        return 2
+    return 3
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("ano")
@@ -146,13 +162,25 @@ def main():
     print(f"{len(capturas)} capturas no índice, {len(escolhidas)} arquivos distintos", flush=True)
 
     feitos, pulados, falhas, paginas = [], [], [], []
-    for i, (rel, c) in enumerate(sorted(escolhidas.items())):
+    inicio = time.monotonic()
+    fila = sorted(escolhidas.items(), key=lambda item: (prioridade(item[0]), item[0]))
+    restantes = 0
+    for i, (rel, c) in enumerate(fila):
         if len(feitos) >= MAX_ARQUIVOS:
             print(f"Parei em {MAX_ARQUIVOS} arquivos (limite de segurança).")
             break
-        if not args.tudo and os.path.isfile(rel) and os.path.getsize(rel) > 0:
+        # X.php pode já ter virado X.html (e X.php/ com o redirecionamento) numa rodada anterior
+        ja_tem = (os.path.isfile(rel) and os.path.getsize(rel) > 0) or (rel.endswith(".php") and os.path.isdir(rel))
+        if not args.tudo and ja_tem:
             pulados.append(rel)
             continue
+        if TEMPO_MIN and time.monotonic() - inicio > TEMPO_MIN * 60:
+            restantes = sum(
+                1 for r, _ in fila[i:]
+                if args.tudo or not ((os.path.isfile(r) and os.path.getsize(r) > 0) or (r.endswith(".php") and os.path.isdir(r)))
+            )
+            print(f"Tempo esgotado ({TEMPO_MIN:g} min): ficaram {restantes} arquivos para a próxima execução.", flush=True)
+            break
         original = urllib.parse.quote(c["original"], safe=":/?&=%+,;@~!$'()*")
         corpo = buscar(f"{BASE}/web/{c['timestamp']}id_/{original}")
         time.sleep(PAUSA)
@@ -175,8 +203,10 @@ def main():
         f"- Arquivos gravados: **{len(feitos)}** ({len(paginas)} páginas HTML)",
         f"- Já existiam e foram mantidos: {len(pulados)}",
         f"- Não vieram (falha no download): {len(falhas)}",
-        "",
     ]
+    if restantes:
+        linhas.append(f"- **Ficaram para a próxima execução (tempo esgotado): {restantes}.** Rode o workflow de novo para continuar: ele só baixa o que falta.")
+    linhas.append("")
     if paginas:
         linhas += ["### Páginas recuperadas", ""] + [f"- `{rel}` (captura de {ts[:8]})" for rel, ts in paginas] + [""]
     if falhas:

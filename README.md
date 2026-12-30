@@ -82,6 +82,16 @@ inteira e partes de 2017 e 2018 voltaram:
 4. O resultado vai para o branch `wayback/<ano>`, com um resumo do que veio. Nada vai
    para a `main` nem ao ar sem revisão.
 
+Rode um ano de cada vez: com várias execuções ao mesmo tempo o Wayback Machine passa a
+responder devagar. O download para sozinho depois de duas horas e meia e envia o que já
+veio (estilo e scripts primeiro, depois as páginas, depois as imagens); o resumo diz
+quantos arquivos ficaram faltando. Para continuar, rode de novo o mesmo ano: ele parte
+do que já está no branch e só baixa o que falta.
+
+Se as páginas vierem sem a folha de estilo, rode de novo com uma data mais tarde no
+campo "até": o padrão só olha capturas até 30/06 do ano seguinte, e às vezes o estilo
+só foi capturado anos depois (foi o caso de 2010).
+
 O script fica em `.github/scripts/recuperar_wayback.py` e também roda no computador:
 `python3 .github/scripts/recuperar_wayback.py 2016`.
 
