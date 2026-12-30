@@ -3,12 +3,15 @@ name: Recuperar edição do Wayback Machine
 # Roda só quando alguém pede (Actions > este workflow > Run workflow).
 # Baixa do Wayback Machine o que falta no site de uma edição antiga e envia o resultado
 # para o branch wayback/<ano>, para revisão. Nada vai para a main nem ao ar por aqui.
+#
+# Aceita vários anos de uma vez (ex.: "2011 2012 2014"): eles rodam um depois do outro,
+# nunca ao mesmo tempo, porque com execuções em paralelo o Wayback Machine responde devagar.
 
 on:
   workflow_dispatch:
     inputs:
       ano:
-        description: "Ano da edição (ex.: 2016)"
+        description: "Ano da edição (ex.: 2016). Vários anos, separados por espaço ou vírgula, rodam um depois do outro"
         required: true
         type: string
       ate:
@@ -24,16 +27,50 @@ on:
 permissions:
   contents: write
 
+# Uma execução por vez. Para vários anos, informe todos no mesmo campo: se três execuções
+# separadas forem pedidas em seguida, o GitHub só deixa uma na fila e cancela as outras.
 concurrency:
-  group: wayback-${{ inputs.ano }}
+  group: wayback
   cancel-in-progress: false
 
 jobs:
+  preparar:
+    name: Montar a fila
+    runs-on: ubuntu-latest
+    outputs:
+      anos: ${{ steps.fila.outputs.anos }}
+    env:
+      ANOS: ${{ inputs.ano }}
+      ATE: ${{ inputs.ate }}
+    steps:
+      - name: Conferir os anos e a data
+        id: fila
+        run: |
+          set -f
+          [[ -z "$ATE" || "$ATE" =~ ^[0-9]{8}$ ]] || { echo "Data inválida: $ATE"; exit 1; }
+          itens=()
+          for ano in ${ANOS//,/ }; do
+            [[ "$ano" =~ ^20[0-9]{2}$ ]] || { echo "Ano inválido: $ano"; exit 1; }
+            [[ " ${itens[*]} " == *" \"$ano\" "* ]] || itens+=("\"$ano\"")
+          done
+          (( ${#itens[@]} > 0 )) || { echo "Informe pelo menos um ano."; exit 1; }
+          lista="[$(IFS=,; echo "${itens[*]}")]"
+          echo "anos=$lista" >> "$GITHUB_OUTPUT"
+          echo "Fila: $lista" | tee -a "$GITHUB_STEP_SUMMARY"
+
   recuperar:
+    name: Recuperar ${{ matrix.ano }}
+    needs: preparar
     runs-on: ubuntu-latest
     timeout-minutes: 180
+    strategy:
+      # um ano por vez; se um falhar, os seguintes rodam mesmo assim
+      max-parallel: 1
+      fail-fast: false
+      matrix:
+        ano: ${{ fromJSON(needs.preparar.outputs.anos) }}
     env:
-      ANO: ${{ inputs.ano }}
+      ANO: ${{ matrix.ano }}
       ATE: ${{ inputs.ate }}
       TUDO: ${{ inputs.tudo }}
       # O download para sozinho antes do limite do job, para o que já veio ser enviado.
@@ -42,11 +79,6 @@ jobs:
     steps:
       - name: Baixar o repositório
         uses: actions/checkout@v7
-
-      - name: Conferir o ano
-        run: |
-          [[ "$ANO" =~ ^20[0-9]{2}$ ]] || { echo "Ano inválido: $ANO"; exit 1; }
-          [[ -z "$ATE" || "$ATE" =~ ^[0-9]{8}$ ]] || { echo "Data inválida: $ATE"; exit 1; }
 
       # Se uma execução anterior deixou no branch wayback/<ano> arquivos que ainda não estão
       # na main, parte deles: assim esta execução continua de onde a outra parou.
@@ -71,13 +103,14 @@ jobs:
           [[ "$TUDO" == "true" ]] && args+=(--tudo)
           python3 .github/scripts/recuperar_wayback.py "${args[@]}"
 
+      # O Pages entrega .php como download; as páginas viram .html e o endereço antigo redireciona.
+      # Vem antes da troca de links, que só olha arquivos .html, .css e .js.
+      - name: Adaptar páginas em PHP
+        run: python3 .github/scripts/ajustar_php.py "$ANO"
+
       # Sem isto as páginas em WordPress pedem CSS e JavaScript por http:// e aparecem sem estilo
       - name: Trocar links absolutos por caminhos da raiz
         run: python3 .github/scripts/normalizar_links.py "$ANO"
-
-      # O Pages entrega .php como download; as páginas viram .html e o endereço antigo redireciona
-      - name: Adaptar páginas em PHP
-        run: python3 .github/scripts/ajustar_php.py "$ANO"
 
       - name: Enviar para o branch de revisão
         run: |

@@ -75,7 +75,9 @@ Algumas edições antigas vieram incompletas do servidor. O workflow **Recuperar
 Wayback Machine** busca o que falta nas capturas do Wayback Machine; foi assim que 2016
 inteira e partes de 2017 e 2018 voltaram:
 
-1. Em *Actions*, escolha o workflow, clique em *Run workflow* e informe o ano.
+1. Em *Actions*, escolha o workflow, clique em *Run workflow* e informe o ano. Para
+   vários anos, escreva todos no mesmo campo (`2011 2012 2014`): eles rodam um depois
+   do outro.
 2. Ele consulta as capturas de `agilebrazil.com/<ano>/`, baixa o conteúdo original da
    mais recente de cada endereço e grava só o que ainda não existe no repositório.
 3. Troca os links absolutos para o próprio site por caminhos da raiz
@@ -86,8 +88,10 @@ inteira e partes de 2017 e 2018 voltaram:
 4. O resultado vai para o branch `wayback/<ano>`, com um resumo do que veio. Nada vai
    para a `main` nem ao ar sem revisão.
 
-Rode um ano de cada vez: com várias execuções ao mesmo tempo o Wayback Machine passa a
-responder devagar. O download para sozinho depois de duas horas e meia e envia o que já
+O workflow roda um ano de cada vez, porque com execuções ao mesmo tempo o Wayback
+Machine passa a responder devagar. Não peça três execuções separadas em seguida: o
+GitHub só mantém uma na fila e cancela as outras. Use a lista de anos no mesmo campo.
+O download de cada ano para sozinho depois de duas horas e meia e envia o que já
 veio (estilo e scripts primeiro, depois as páginas, depois as imagens); o resumo diz
 quantos arquivos ficaram faltando. Para continuar, rode de novo o mesmo ano: ele parte
 do que já está no branch e só baixa o que falta.
