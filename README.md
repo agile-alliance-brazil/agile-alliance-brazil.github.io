@@ -58,6 +58,21 @@ python3 -m http.server 8000
 
 e acesse <http://localhost:8000/>.
 
+## Recuperar uma edição pelo Wayback Machine
+
+Algumas edições antigas vieram incompletas do servidor (2016 está vazia; 2017 e 2018
+têm páginas faltando). O workflow **Recuperar edição do Wayback Machine** tenta buscar o
+que falta nas capturas do Wayback Machine:
+
+1. Em *Actions*, escolha o workflow, clique em *Run workflow* e informe o ano.
+2. Ele consulta as capturas de `agilebrazil.com/<ano>/`, baixa o conteúdo original da
+   mais recente de cada endereço e grava só o que ainda não existe no repositório.
+3. O resultado vai para o branch `wayback/<ano>`, com um resumo do que veio. Nada vai
+   para a `main` nem ao ar sem revisão.
+
+O script fica em `.github/scripts/recuperar_wayback.py` e também roda no computador:
+`python3 .github/scripts/recuperar_wayback.py 2016`.
+
 ## Imagens dos cards
 
 Ficam em `assets/img/edicoes/`, uma por edição. São ilustrações em traço, em SVG, feitas
