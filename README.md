@@ -38,9 +38,9 @@ servidor: os caminhos `/<ano>/...` estão embutidos nas páginas. Ele só é alt
 corrigir link quebrado ou para funcionar no Pages, sempre em commit próprio que diz o
 que mudou.
 
-Links para outros sites abrem sempre em nova aba. Depois de acrescentar ou recuperar uma
-edição, rode `python3 .github/scripts/links_externos.py <ano>`, que põe o
-`target="_blank"` onde faltar.
+Links para outros sites abrem sempre em nova aba. Depois de acrescentar uma edição, rode
+`python3 .github/scripts/links_externos.py <ano>`, que põe o `target="_blank"` onde
+faltar. Na recuperação pelo Wayback Machine isso já é feito pelo workflow.
 
 Para acrescentar uma edição:
 
@@ -84,7 +84,8 @@ inteira e partes de 2017 e 2018 voltaram:
    (`.github/scripts/normalizar_links.py`), para o CSS não ser bloqueado em HTTPS.
    Se o site era em PHP, as páginas viram `.html` e o endereço antigo passa a
    redirecionar (`.github/scripts/ajustar_php.py`), porque o Pages entrega `.php`
-   como download.
+   como download. Por fim, os links para outros sites passam a abrir em nova aba
+   (`.github/scripts/links_externos.py`).
 4. O resultado vai para o branch `wayback/<ano>`, com um resumo do que veio. Nada vai
    para a `main` nem ao ar sem revisão.
 
