@@ -905,7 +905,7 @@ table {
  */
 @font-face {
   font-family: 'league_spartanregular';
-  src: url("http://www.agilebrazil.com/2018/wp-content/themes/ab2017/assets/fonts/leaguespartan.woff2") format("woff2"), url("http://www.agilebrazil.com/2018/wp-content/themes/ab2017/assets/fonts/leaguespartan.woff") format("woff");
+  src: url("/2018/wp-content/themes/ab2017/assets/fonts/leaguespartan.woff2") format("woff2"), url("/2018/wp-content/themes/ab2017/assets/fonts/leaguespartan.woff") format("woff");
   font-weight: normal;
   font-style: normal; }
 
@@ -1048,16 +1048,16 @@ nav.main-menu {
     background: #d8d8d8;
     opacity: 0.7; }
   .social-networking .social-icon--twitter {
-    background: url(http://www.agilebrazil.com/2018/wp-content/themes/ab2017/assets/img/social-icons/twitter.png) no-repeat center center;
+    background: url(/2018/wp-content/themes/ab2017/assets/img/social-icons/twitter.png) no-repeat center center;
     background-size: contain; }
   .social-networking .social-icon--facebook {
-    background: url(http://www.agilebrazil.com/2018/wp-content/themes/ab2017/assets/img/social-icons/facebook.png) no-repeat center center;
+    background: url(/2018/wp-content/themes/ab2017/assets/img/social-icons/facebook.png) no-repeat center center;
     background-size: contain; }
   .social-networking .social-icon--linkedin {
-    background: url(http://www.agilebrazil.com/2018/wp-content/themes/ab2017/assets/img/social-icons/linkedin.png) no-repeat center center;
+    background: url(/2018/wp-content/themes/ab2017/assets/img/social-icons/linkedin.png) no-repeat center center;
     background-size: contain; }
   .social-networking .social-icon--vimeo {
-    background: url(http://www.agilebrazil.com/2018/wp-content/themes/ab2017/assets/img/social-icons/vimeo.png) no-repeat center center;
+    background: url(/2018/wp-content/themes/ab2017/assets/img/social-icons/vimeo.png) no-repeat center center;
     background-size: contain; }
 
 /**
@@ -1073,7 +1073,7 @@ nav.main-menu {
 #teaser {
   padding-top: 5em;
   text-align: center;
-  background: url(http://www.agilebrazil.com/2018/wp-content/uploads/2018/01/cover.jpg) no-repeat center;
+  background: url(/2018/wp-content/uploads/2018/01/cover.jpg) no-repeat center;
   background-size: cover; }
   @media (min-width: 750px) {
     #teaser {
@@ -1114,7 +1114,7 @@ nav.main-menu {
     padding-bottom: 60px; }
     @media (min-width: 750px) {
       #path .container {
-        /*background: url(http://www.agilebrazil.com/2018/wp-content/themes/ab2017/assets/img/bg_tree.png) no-repeat 100% 105%;*/ } }
+        /*background: url(/2018/wp-content/themes/ab2017/assets/img/bg_tree.png) no-repeat 100% 105%;*/ } }
   #path h1 {
     margin-bottom: 1em;
     text-transform: uppercase;
