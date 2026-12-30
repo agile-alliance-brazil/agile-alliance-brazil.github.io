@@ -38,6 +38,10 @@ servidor: os caminhos `/<ano>/...` estão embutidos nas páginas. Ele só é alt
 corrigir link quebrado ou para funcionar no Pages, sempre em commit próprio que diz o
 que mudou.
 
+Links para outros sites abrem sempre em nova aba. Depois de acrescentar ou recuperar uma
+edição, rode `python3 .github/scripts/links_externos.py <ano>`, que põe o
+`target="_blank"` onde faltar.
+
 Para acrescentar uma edição:
 
 1. Copie o site gerado para a pasta `/<ano>/`, sem o `.htaccess`: o Pages não lê esse
