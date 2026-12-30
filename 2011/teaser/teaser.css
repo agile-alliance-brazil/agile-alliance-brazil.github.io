@@ -1,0 +1,37 @@
+html,body {
+	margin:0;
+	padding:0;
+	border:0;
+}
+body {
+	background: url('../imagens/fundo-fotos.png');
+	background-repeat: no-repeat;
+	background-position: center;
+	background-attachment: fixed;
+}
+img {
+	border:0;
+}
+a {
+	color: #0093dd;
+}
+a:hover {
+	color: #004299;
+}
+a:visited {
+	color: #003100;
+}
+div#body {
+	margin: 0 auto;
+	width: 460px;
+	text-align: center;
+}
+p.chamada {
+	font-size: 18pt;
+}
+p.questionarios {
+	font-size: 14pt;
+}
+div#body #footer {
+	font-size: 8pt;
+}
