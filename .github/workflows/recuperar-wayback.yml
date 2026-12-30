@@ -56,6 +56,10 @@ jobs:
       - name: Trocar links absolutos por caminhos da raiz
         run: python3 .github/scripts/normalizar_links.py "$ANO"
 
+      # O Pages entrega .php como download; as páginas viram .html e o endereço antigo redireciona
+      - name: Adaptar páginas em PHP
+        run: python3 .github/scripts/ajustar_php.py "$ANO"
+
       - name: Enviar para o branch de revisão
         run: |
           if [[ -z "$(git status --porcelain -- "$ANO")" ]]; then

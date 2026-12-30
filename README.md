@@ -23,8 +23,10 @@ Cada push na `main` publica o site.
 
 ## Edições anteriores
 
-Estão aqui as edições de 2015 a 2026. A de 2016 estava vazia no servidor de origem e
-foi recuperada do Wayback Machine, assim como páginas que faltavam em 2017 e 2018.
+A home lista as edições de 2010 a 2026. De 2015 a 2026 o conteúdo veio do servidor de
+origem; 2016 estava vazia lá e foi recuperada do Wayback Machine, assim como 2011 e
+páginas que faltavam em 2017 e 2018. Edição cujo site não foi possível recuperar
+aparece na home sem link, com o selo "Site indisponível".
 
 Cada edição mora em `/<ano>/`, o mesmo endereço que sempre teve em
 `agilebrazil.com/<ano>/`. O conteúdo da pasta é o HTML já gerado, copiado do
@@ -69,6 +71,9 @@ inteira e partes de 2017 e 2018 voltaram:
    mais recente de cada endereço e grava só o que ainda não existe no repositório.
 3. Troca os links absolutos para o próprio site por caminhos da raiz
    (`.github/scripts/normalizar_links.py`), para o CSS não ser bloqueado em HTTPS.
+   Se o site era em PHP, as páginas viram `.html` e o endereço antigo passa a
+   redirecionar (`.github/scripts/ajustar_php.py`), porque o Pages entrega `.php`
+   como download.
 4. O resultado vai para o branch `wayback/<ano>`, com um resumo do que veio. Nada vai
    para a `main` nem ao ar sem revisão.
 
