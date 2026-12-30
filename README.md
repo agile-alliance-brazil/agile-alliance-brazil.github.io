@@ -38,9 +38,11 @@ servidor: os caminhos `/<ano>/...` estão embutidos nas páginas. Ele só é alt
 corrigir link quebrado ou para funcionar no Pages, sempre em commit próprio que diz o
 que mudou.
 
-O site publicado tem de caber em 1 GB. Por isso as fotos de câmera de 2012 (3456 px,
-até 5 MB cada) foram reduzidas para 1920 px no lado maior, em JPEG de qualidade 82;
-os originais continuam no histórico do git.
+O site publicado tem de caber em 1 GB. Por isso as imagens muito grandes de 2012 e de
+2023 a 2026 (fotos de câmera com até 17 MB cada) foram reduzidas para 1920 px no lado
+maior, com JPEG em qualidade 82; os originais continuam no histórico do git. Depois de
+acrescentar uma edição, veja o que seria reduzido com
+`python3 .github/scripts/reduz_imagens.py <ano>` e aplique com `--aplicar`.
 
 Links para outros sites abrem sempre em nova aba. Depois de acrescentar uma edição, rode
 `python3 .github/scripts/links_externos.py <ano>`, que põe o `target="_blank"` onde
