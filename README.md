@@ -38,6 +38,10 @@ servidor: os caminhos `/<ano>/...` estão embutidos nas páginas. Ele só é alt
 corrigir link quebrado ou para funcionar no Pages, sempre em commit próprio que diz o
 que mudou.
 
+O site publicado tem de caber em 1 GB. Por isso as fotos de câmera de 2012 (3456 px,
+até 5 MB cada) foram reduzidas para 1920 px no lado maior, em JPEG de qualidade 82;
+os originais continuam no histórico do git.
+
 Links para outros sites abrem sempre em nova aba. Depois de acrescentar uma edição, rode
 `python3 .github/scripts/links_externos.py <ano>`, que põe o `target="_blank"` onde
 faltar. Na recuperação pelo Wayback Machine isso já é feito pelo workflow.
