@@ -24,13 +24,14 @@ Cada push na `main` publica o site.
 ## Edições anteriores
 
 A home lista as edições de 2010 a 2026. De 2015 a 2026 o conteúdo veio do servidor de
-origem; 2016 estava vazia lá e foi recuperada do Wayback Machine, assim como 2010, 2011, 2012 e
+origem; 2016 estava vazia lá e foi recuperada do Wayback Machine, assim como 2010, 2011, 2012,
+2014 e
 páginas que faltavam em 2017 e 2018. Edição cujo site não foi possível recuperar
 aparece na home sem link, com o selo "Site indisponível". Não há meio-termo: o
-card só ganha link quando o site abre com o visual original. De 2014 vieram as
-páginas, mas não a folha de estilo; elas ficam na pasta da edição e o card segue
-sem link até o estilo ser recuperado. Foi o caso de 2010, que só ficou completa
-numa segunda execução com um período maior de capturas.
+card só ganha link quando o site abre com o visual original. Se vierem as páginas
+mas não a folha de estilo, elas ficam na pasta da edição e o card segue sem link
+até o estilo ser recuperado. Foi o caso de 2010 e 2014, que só ficaram completas
+numa segunda execução com um período maior de capturas. De 2013 ainda não veio nada.
 
 Cada edição mora em `/<ano>/`, o mesmo endereço que sempre teve em
 `agilebrazil.com/<ano>/`. O conteúdo da pasta é o HTML já gerado, copiado do
