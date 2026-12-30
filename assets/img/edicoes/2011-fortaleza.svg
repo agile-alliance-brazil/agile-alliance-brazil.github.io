@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 760" role="img" aria-label="">
+  <defs>
+    <linearGradient id="f" x1="0" y1="0" x2="0.5" y2="1">
+      <stop offset="0" stop-color="#22bb8d"/>
+      <stop offset="1" stop-color="#09584f"/>
+    </linearGradient>
+  </defs>
+  <rect width="760" height="760" fill="url(#f)"/>
+  <circle cx="620" cy="250" r="60" fill="#ffd98a"/>
+  <g fill="none" stroke="#fff4e2" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0 440 H560 M0 414 H470"/>
+    <path d="M28 414 V440" stroke-width="3"/>
+    <path d="M62 414 V440" stroke-width="3"/>
+    <path d="M96 414 V440" stroke-width="3"/>
+    <path d="M130 414 V440" stroke-width="3"/>
+    <path d="M164 414 V440" stroke-width="3"/>
+    <path d="M198 414 V440" stroke-width="3"/>
+    <path d="M232 414 V440" stroke-width="3"/>
+    <path d="M266 414 V440" stroke-width="3"/>
+    <path d="M300 414 V440" stroke-width="3"/>
+    <path d="M334 414 V440" stroke-width="3"/>
+    <path d="M368 414 V440" stroke-width="3"/>
+    <path d="M402 414 V440" stroke-width="3"/>
+    <path d="M436 414 V440" stroke-width="3"/>
+    <path d="M40 440 V520"/>
+    <path d="M92 440 V520"/>
+    <path d="M144 440 V520"/>
+    <path d="M196 440 V520"/>
+    <path d="M248 440 V520"/>
+    <path d="M300 440 V520"/>
+    <path d="M352 440 V520"/>
+    <path d="M404 440 V520"/>
+    <path d="M456 440 V520"/>
+    <path d="M508 440 V520"/>
+    <path d="M40 440 L92 520 M92 440 L40 520" stroke-width="3" opacity=".8"/>
+    <path d="M248 440 L300 520 M300 440 L248 520" stroke-width="3" opacity=".8"/>
+    <path d="M456 440 L508 520 M508 440 L456 520" stroke-width="3" opacity=".8"/>
+    <path d="M470 440 V374 H560 V440 M456 374 L515 332 L574 374 Z M515 332 V310"/>
+    <path d="M494 440 V400 H536 V440" stroke-width="3"/>
+    <path d="M0 520 H760"/>
+    <path d="M590 470 q11 -9 22 0 t22 0 q11 -9 22 0 t22 0 q11 -9 22 0 t22 0" opacity=".8"/>
+    <path d="M600 566 q11 -9 22 0 t22 0 q11 -9 22 0 t22 0 q11 -9 22 0 t22 0" opacity=".8"/>
+    <path d="M120 580 q11 -9 22 0 t22 0 q11 -9 22 0 t22 0 q11 -9 22 0 t22 0 q11 -9 22 0 t22 0" opacity=".8"/>
+    <path d="M380 566 q11 -9 22 0 t22 0 q11 -9 22 0 t22 0 q11 -9 22 0 t22 0" opacity=".8"/>
+    <path d="M250 624 q11 -9 22 0 t22 0 q11 -9 22 0 t22 0 q11 -9 22 0 t22 0 q11 -9 22 0 t22 0" opacity=".8"/>
+    <path d="M520 628 q11 -9 22 0 t22 0 q11 -9 22 0 t22 0 q11 -9 22 0 t22 0" opacity=".8"/>
+    <path d="M250 190 q9 -9 18 0 q9 -9 18 0 M330 248 q7 -7 14 0 q7 -7 14 0 M170 268 q7 -7 14 0 q7 -7 14 0" stroke-width="4"/>
+  </g>
+</svg>

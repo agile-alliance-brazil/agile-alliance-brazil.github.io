@@ -243,15 +243,21 @@ a.edicao:focus-visible img {
   transform: scale(1.06);
 }
 
-/* Edição sem site para abrir: mesmo card, sem link e com a imagem mais apagada */
+/* Edição sem site para abrir: mesmo card, sem link, com a imagem mais apagada e um selo */
 .edicao-sem-site img {
-  filter: saturate(0.45);
+  filter: saturate(0.35);
 }
 
-.nota {
-  font-size: 0.8125rem;
-  font-weight: 500;
-  opacity: 0.85;
+.selo {
+  position: absolute;
+  top: clamp(0.6rem, 1.6vw, 1rem);
+  left: clamp(0.6rem, 1.6vw, 1rem);
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+  background: rgba(10, 22, 28, 0.62);
+  font-size: clamp(0.6875rem, 1vw, 0.8125rem);
+  font-weight: 600;
+  line-height: 1.3;
 }
 
 .edicao-texto {

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 760" role="img" aria-label="">
+  <defs>
+    <linearGradient id="f" x1="0" y1="0" x2="0.5" y2="1">
+      <stop offset="0" stop-color="#cf6b3d"/>
+      <stop offset="1" stop-color="#74291b"/>
+    </linearGradient>
+  </defs>
+  <rect width="760" height="760" fill="url(#f)"/>
+  <circle cx="156" cy="180" r="56" fill="#ffd98a"/>
+  <g fill="none" stroke="#fff4e2" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0 470 C80 430 150 440 214 478 M546 480 C610 436 690 432 760 462" opacity=".65"/>
+    <path d="M300 306 C262 366 268 446 336 498 H424 C492 446 498 366 460 306"/>
+    <path d="M300 306 a80 17 0 0 0 160 0 a80 17 0 0 0 -160 0"/>
+    <path d="M296 334 C330 356 430 356 464 334" opacity=".85"/>
+    <path d="M318 300 C338 250 422 250 442 300"/>
+    <path d="M412 292 L520 170 M506 186 L534 154" />
+    <path d="M506 186 L534 154" stroke-width="9"/>
+    <path d="M336 498 L322 520 M424 498 L438 520 M380 498 V520"/>
+    <path d="M338 232 q-16 -20 0 -40 t0 -40 M374 216 q-16 -20 0 -40 t0 -40" opacity=".85"/>
+    <path d="M60 520 H700"/>
+    <path d="M150 566 H330" opacity=".6"/>
+    <path d="M420 566 H620" opacity=".6"/>
+    <path d="M240 606 H520" opacity=".6"/>
+  </g>
+</svg>

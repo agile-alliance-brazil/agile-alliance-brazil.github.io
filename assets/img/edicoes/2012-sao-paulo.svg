@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 760" role="img" aria-label="">
+  <defs>
+    <linearGradient id="f" x1="0" y1="0" x2="0.5" y2="1">
+      <stop offset="0" stop-color="#e6a930"/>
+      <stop offset="1" stop-color="#a9570c"/>
+    </linearGradient>
+  </defs>
+  <rect width="760" height="760" fill="url(#f)"/>
+  <circle cx="604" cy="168" r="54" fill="#ffd98a"/>
+  <g fill="none" stroke="#fff4e2" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M60 520 V330 H128 V520 M94 330 V286 M128 384 H176 V520 M584 520 V360 H640 V520 M640 300 H700 V520 M670 300 V262" opacity=".65"/>
+    <path d="M176 520 V292 H584 V520"/>
+    <path d="M204 520 V320 H556 V520"/>
+    <path d="M222 336 H538 V432 H222 Z M222 384 H538"/>
+    <path d="M254 336 V432" stroke-width="3" opacity=".85"/>
+    <path d="M286 336 V432" stroke-width="3" opacity=".85"/>
+    <path d="M318 336 V432" stroke-width="3" opacity=".85"/>
+    <path d="M350 336 V432" stroke-width="3" opacity=".85"/>
+    <path d="M382 336 V432" stroke-width="3" opacity=".85"/>
+    <path d="M414 336 V432" stroke-width="3" opacity=".85"/>
+    <path d="M446 336 V432" stroke-width="3" opacity=".85"/>
+    <path d="M478 336 V432" stroke-width="3" opacity=".85"/>
+    <path d="M510 336 V432" stroke-width="3" opacity=".85"/>
+    <path d="M40 520 H720"/>
+    <path d="M250 520 V486 H330 V520 M430 520 V496 H470 V520" stroke-width="3" opacity=".8"/>
+    <path d="M110 566 H300" opacity=".6"/>
+    <path d="M380 566 H650" opacity=".6"/>
+    <path d="M200 608 H520" opacity=".6"/>
+  </g>
+</svg>
