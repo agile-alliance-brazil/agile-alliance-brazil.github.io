@@ -26,8 +26,9 @@ jobs:
         uses: actions/checkout@v7
 
       # O site é HTML puro: não há build. Só separamos o que vai ao ar do que é do
-      # repositório (README, workflows) e do que veio junto do servidor antigo e não
-      # serve aqui (.htaccess e sobras de download na pasta de 2025).
+      # repositório (README, workflows) e das sobras de download que vieram do servidor
+      # antigo na pasta de 2025. O .htaccess fica na lista por precaução, caso venha
+      # junto na cópia de uma nova edição: o Pages não o lê.
       - name: Montar a pasta publicada
         run: |
           mkdir _publicado

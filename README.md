@@ -40,7 +40,8 @@ que mudou.
 
 Para acrescentar uma edição:
 
-1. Copie o site gerado para a pasta `/<ano>/`.
+1. Copie o site gerado para a pasta `/<ano>/`, sem o `.htaccess`: o Pages não lê esse
+   arquivo. Rotas e redirecionamentos que dependiam dele precisam virar páginas `.html`.
 2. Acrescente o card no começo da lista em `index.html` **e** em
    `edicoes-anteriores/index.html` (a lista se repete nos dois arquivos), com uma
    imagem quadrada em `assets/img/edicoes/`. Todos os cards têm o mesmo tamanho:
