@@ -8,7 +8,8 @@ O GitHub Pages entrega arquivos .php como download, não como página. Para cada
 página X.php (que na cópia recuperada já é HTML pronto), este script:
 
 1. grava o conteúdo em X.html;
-2. troca, em todas as páginas da pasta, os links para X.php por X.html;
+2. troca, em todas as páginas da pasta, os links para X.php por X.html
+   (só quando X.html existe: links para xmlrpc.php e afins não são tocados);
 3. deixa em X.php/ uma página mínima que redireciona para X.html, para o
    endereço antigo continuar funcionando;
 4. se a pasta não tiver página inicial mas tiver pt/, cria um index.html que
@@ -18,6 +19,7 @@ import os
 import re
 import shutil
 import sys
+from urllib.parse import unquote
 
 LINK_PHP = re.compile(r"""(?P<attr>\b(?:href|src|action)\s*=\s*)(?P<q>["'])(?P<url>[^"']*?)\.php(?P<fim>(?:[?#][^"']*)?)(?P=q)""", re.I)
 EXTERNO = re.compile(r"^(?:[a-z][a-z0-9+.-]*:)?//|^[a-z][a-z0-9+.-]*:", re.I)
@@ -41,13 +43,30 @@ def redireciona(destino):
     )
 
 
-def troca_links(texto):
+def troca_links(texto, pasta_da_pagina, raiz_do_site):
+    """Troca X.php por X.html só quando X.html existe de fato (página convertida).
+
+    Links para .php que não é página nossa (xmlrpc.php do WordPress, página que
+    não foi recuperada) ficam como estão.
+    """
+    trocas = 0
+
     def f(m):
+        nonlocal trocas
         url = m.group("url")
         if EXTERNO.match(url) and not PROPRIO.match(url):
             return m.group(0)
+        caminho = unquote(PROPRIO.sub("/", url))
+        if caminho.startswith("/"):
+            alvo = os.path.join(raiz_do_site, caminho.lstrip("/"))
+        else:
+            alvo = os.path.normpath(os.path.join(pasta_da_pagina, caminho))
+        if not os.path.isfile(alvo + ".html"):
+            return m.group(0)
+        trocas += 1
         return f'{m.group("attr")}{m.group("q")}{url}.html{m.group("fim")}{m.group("q")}'
-    return LINK_PHP.subn(f, texto)
+
+    return LINK_PHP.sub(f, texto), trocas
 
 
 def ajustar(pasta):
@@ -72,6 +91,7 @@ def ajustar(pasta):
         with open(os.path.join(caminho, "index.html"), "w", encoding="utf-8") as f:
             f.write(redireciona(alvo))
     # 2: links em todas as páginas
+    raiz_do_site = os.path.dirname(os.path.abspath(pasta))
     trocas = 0
     for raiz, _, nomes in os.walk(pasta):
         if raiz.lower().endswith(".php"):
@@ -82,7 +102,7 @@ def ajustar(pasta):
             caminho = os.path.join(raiz, nome)
             with open(caminho, encoding="utf-8", errors="surrogateescape", newline="") as f:
                 original = f.read()
-            novo, n = troca_links(original)
+            novo, n = troca_links(original, raiz, raiz_do_site)
             if n and novo != original:
                 with open(caminho, "w", encoding="utf-8", errors="surrogateescape", newline="") as f:
                     f.write(novo)
