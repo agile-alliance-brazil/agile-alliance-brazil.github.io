@@ -52,6 +52,10 @@ jobs:
           [[ "$TUDO" == "true" ]] && args+=(--tudo)
           python3 .github/scripts/recuperar_wayback.py "${args[@]}"
 
+      # Sem isto as páginas em WordPress pedem CSS e JavaScript por http:// e aparecem sem estilo
+      - name: Trocar links absolutos por caminhos da raiz
+        run: python3 .github/scripts/normalizar_links.py "$ANO"
+
       - name: Enviar para o branch de revisão
         run: |
           if [[ -z "$(git status --porcelain -- "$ANO")" ]]; then

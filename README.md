@@ -23,8 +23,8 @@ Cada push na `main` publica o site.
 
 ## Edições anteriores
 
-Estão aqui as edições de 2015 a 2026. A de 2016 está vazia no servidor de origem
-(`2016/index.html` tem zero bytes), por isso o card dela não tem link.
+Estão aqui as edições de 2015 a 2026. A de 2016 estava vazia no servidor de origem e
+foi recuperada do Wayback Machine, assim como páginas que faltavam em 2017 e 2018.
 
 Cada edição mora em `/<ano>/`, o mesmo endereço que sempre teve em
 `agilebrazil.com/<ano>/`. O conteúdo da pasta é o HTML já gerado, copiado do
@@ -60,14 +60,16 @@ e acesse <http://localhost:8000/>.
 
 ## Recuperar uma edição pelo Wayback Machine
 
-Algumas edições antigas vieram incompletas do servidor (2016 está vazia; 2017 e 2018
-têm páginas faltando). O workflow **Recuperar edição do Wayback Machine** tenta buscar o
-que falta nas capturas do Wayback Machine:
+Algumas edições antigas vieram incompletas do servidor. O workflow **Recuperar edição do
+Wayback Machine** busca o que falta nas capturas do Wayback Machine; foi assim que 2016
+inteira e partes de 2017 e 2018 voltaram:
 
 1. Em *Actions*, escolha o workflow, clique em *Run workflow* e informe o ano.
 2. Ele consulta as capturas de `agilebrazil.com/<ano>/`, baixa o conteúdo original da
    mais recente de cada endereço e grava só o que ainda não existe no repositório.
-3. O resultado vai para o branch `wayback/<ano>`, com um resumo do que veio. Nada vai
+3. Troca os links absolutos para o próprio site por caminhos da raiz
+   (`.github/scripts/normalizar_links.py`), para o CSS não ser bloqueado em HTTPS.
+4. O resultado vai para o branch `wayback/<ano>`, com um resumo do que veio. Nada vai
    para a `main` nem ao ar sem revisão.
 
 O script fica em `.github/scripts/recuperar_wayback.py` e também roda no computador:
